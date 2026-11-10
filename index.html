@@ -263,8 +263,8 @@
 
             <div class="resolution-rows">
               <div class="resolution-row"><span class="resolution-name">McFarland</span><div class="resolution-track"><span class="resolution-point demo" style="--x:90%" title="McFarland demonstration subsample: 0.900"></span></div></div>
-              <div class="resolution-row"><span class="resolution-name">GSE306429</span><div class="resolution-track"><span class="resolution-range" style="--from:42.2%;--to:100%"></span><span class="resolution-point rna" style="--x:42.2%" title="CD34+: 0.422"><span class="point-label">CD34+</span></span><span class="resolution-point rna" style="--x:78.9%" title="A375: 0.789"><span class="point-label">A375</span></span><span class="resolution-point rna label-left" style="--x:100%" title="A549: 1.000"><span class="point-label">A549</span></span></div></div>
-              <div class="resolution-row"><span class="resolution-name">Tahoe-100M</span><div class="resolution-track"><span class="resolution-range" style="--from:69.2%;--to:87.3%"></span><span class="resolution-point rna" style="--x:69.2%" title="cell context: 0.692"></span><span class="resolution-point demo" style="--x:71.4%" title="demonstration subsample: 0.714"></span><span class="resolution-point rna" style="--x:76.8%" title="cell context: 0.768"></span><span class="resolution-point rna" style="--x:87.3%" title="cell context: 0.873"></span></div></div>
+              <div class="resolution-row"><span class="resolution-name">GSE306429</span><div class="resolution-track"><span class="resolution-range" style="--from:42.2%;--to:100%"></span><span class="resolution-point rna" style="--x:42.2%" title="CD34+: 0.422 (plate-matched reference: 0.240)"><span class="point-label">CD34+</span></span><span class="resolution-point rna" style="--x:78.9%" title="A375: 0.789 (plate-matched reference: 0.632)"><span class="point-label">A375</span></span><span class="resolution-point rna label-left" style="--x:100%" title="A549: 1.000 (plate-matched reference: 0.411)"><span class="point-label">A549</span></span></div></div>
+              <div class="resolution-row"><span class="resolution-name">Tahoe-100M</span><div class="resolution-track"><span class="resolution-range" style="--from:69.2%;--to:87.3%"></span><span class="resolution-point rna" style="--x:69.2%" title="cell context: 0.692 (plate-matched reference: 0.665)"></span><span class="resolution-point demo" style="--x:71.4%" title="demonstration subsample: 0.714"></span><span class="resolution-point rna" style="--x:76.8%" title="cell context: 0.768 (plate-matched reference: 0.695)"></span><span class="resolution-point rna" style="--x:87.3%" title="cell context: 0.873 (plate-matched reference: 0.835)"></span></div></div>
               <div class="resolution-row"><span class="resolution-name">Norman</span><div class="resolution-track"><span class="resolution-point rna" style="--x:68.7%" title="Norman 2019: 0.687"></span></div></div>
               <div class="resolution-row"><span class="resolution-name">Replogle</span><div class="resolution-track"><span class="resolution-point rna" style="--x:51.2%" title="Replogle 2022: 0.512"></span></div></div>
               <div class="resolution-row"><span class="resolution-name">Adamson</span><div class="resolution-track"><span class="resolution-point rna" style="--x:48.4%" title="Adamson 2016: 0.484"></span></div></div>
@@ -284,9 +284,9 @@
 
           <aside class="resolution-summary">
             <span class="resolution-summary-kicker">What the broader panel shows</span>
-            <div class="resolution-summary-item"><strong>21 / 31</strong><p>Configurations have detection fractions below 0.50 at the frozen analysis settings.</p></div>
+            <div class="resolution-summary-item"><strong>21 / 31</strong><p>Configurations have detection fractions below 0.50 at the frozen analysis settings, and 22 / 31 with plate-matched reference cells.</p></div>
             <div class="resolution-summary-item"><strong>0 / 6</strong><p>Prespecified screens identify more than half of their perturbations against the nearest competitor at 50 cells per group.</p></div>
-            <div class="resolution-summary-item"><strong>Context matters</strong><p>GSE306429 ranges from 0.42 in CD34+ to 1.00 in A549; Parse 10M ranges from 0.26 to 0.68 across donors.</p></div>
+            <div class="resolution-summary-item"><strong>Context matters</strong><p>Parse 10M ranges from 0.26 to 0.68 across three donors at similar depth. In plate-structured GSE306429, matching reference cells by plate lowers A549, A375 and CD34+ from 1.00, 0.79 and 0.42 to 0.41, 0.63 and 0.24.</p></div>
             <p class="resolution-caveat"><strong>This is not a dataset-quality leaderboard.</strong> Detection is one measurement axis. Identification, split-half reproducibility and model-ranking resolution answer different questions and are reported separately.</p>
             <a class="resolution-data-link" href="https://github.com/Boom5426/PertResolve/blob/main/results/canonical/resolution_panel_v2_table.csv" target="_blank" rel="noopener noreferrer">Canonical broader-panel table <span>↗</span></a>
           </aside>
@@ -313,7 +313,7 @@
           <article class="driver-card">
             <span class="driver-value">depth ≠ resolution</span><span class="driver-label">cross-dataset comparison</span>
             <h3>The deepest experiment is not necessarily the most resolvable.</h3>
-            <p>Parse 10M is the deepest point in the cell-depth comparison, yet donor 1 reaches only 0.256 detection fraction. GSE306429 A549 reaches 1.00 with far fewer cells per perturbation. Depth reduces sampling uncertainty but cannot manufacture an absent or weak response distinction.</p>
+            <p>Across 25 configurations, detection rises with cells per perturbation (Spearman ρ = 0.67), but depth alone does not account for it. Parse 10M is the deepest point in the comparison, yet its three donors, at 10,900 to 13,100 cells per perturbation, reach 0.256, 0.411 and 0.678. Depth reduces sampling uncertainty but cannot manufacture an absent or weak response distinction.</p>
           </article>
           <article class="driver-card">
             <span class="driver-value">no single gate</span><span class="driver-label">independent measurement and ranking axes</span>
