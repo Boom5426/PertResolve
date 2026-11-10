@@ -1,0 +1,333 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "CAL_M": {
+    "configs": [
+      "gse306429_A375",
+      "gse306429_A549",
+      "gse306429_CD34",
+      "perturbmulti_rna",
+      "sciplex3_A549_24h",
+      "sciplex3_MCF7_24h",
+      "tahoe100m_CVCL_0459",
+      "tahoe100m_CVCL_0480",
+      "tahoe100m_CVCL_0546"
+    ],
+    "n_pseudo_units": 1096,
+    "n_detected": 8,
+    "fpr": 0.0072992700729927005,
+    "ci95_cluster_bootstrap": [
+      0.0019596574261888664,
+      0.011016321798503625
+    ],
+    "ci95_wilson": [
+      0.003703213283526314,
+      0.01433707667059957
+    ],
+    "ci95": [
+      0.0019596574261888664,
+      0.01433707667059957
+    ],
+    "verdict": "pass"
+  },
+  "per_config_calibration": {
+    "gse306429_A375": {
+      "n_pseudo_units": 74,
+      "n_detected": 0,
+      "fpr": 0.0,
+      "wilson95": [
+        0.0,
+        0.04934977939638607
+      ]
+    },
+    "gse306429_A549": {
+      "n_pseudo_units": 71,
+      "n_detected": 1,
+      "fpr": 0.014084507042253521,
+      "wilson95": [
+        0.002490603270544213,
+        0.07556050520249005
+      ]
+    },
+    "gse306429_CD34": {
+      "n_pseudo_units": 83,
+      "n_detected": 1,
+      "fpr": 0.012048192771084338,
+      "wilson95": [
+        0.0021299774281082692,
+        0.06513580668032404
+      ]
+    },
+    "perturbmulti_rna": {
+      "n_pseudo_units": 14,
+      "n_detected": 0,
+      "fpr": 0.0,
+      "wilson95": [
+        0.0,
+        0.2153108027376358
+      ]
+    },
+    "sciplex3_A549_24h": {
+      "n_pseudo_units": 2,
+      "n_detected": 0,
+      "fpr": 0.0,
+      "wilson95": [
+        0.0,
+        0.6576197724933469
+      ]
+    },
+    "sciplex3_K562_24h": {
+      "n_pseudo_units": 0,
+      "n_detected": 0,
+      "fpr": null,
+      "wilson95": null
+    },
+    "sciplex3_MCF7_24h": {
+      "n_pseudo_units": 24,
+      "n_detected": 0,
+      "fpr": 0.0,
+      "wilson95": [
+        0.0,
+        0.13797620467498017
+      ]
+    },
+    "tahoe100m_CVCL_0459": {
+      "n_pseudo_units": 275,
+      "n_detected": 0,
+      "fpr": 0.0,
+      "wilson95": [
+        0.0,
+        0.013776498075074023
+      ]
+    },
+    "tahoe100m_CVCL_0480": {
+      "n_pseudo_units": 273,
+      "n_detected": 3,
+      "fpr": 0.01098901098901099,
+      "wilson95": [
+        0.003744160426029113,
+        0.031804918323293206
+      ]
+    },
+    "tahoe100m_CVCL_0546": {
+      "n_pseudo_units": 280,
+      "n_detected": 3,
+      "fpr": 0.010714285714285714,
+      "wilson95": [
+        0.003650387458337581,
+        0.031021992191849777
+      ]
+    }
+  },
+  "matched": {
+    "gse306429_A375": {
+      "primary": true,
+      "n_units": 95,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 0.7894736842105263,
+      "released_fraction_evaluable": 0.7894736842105263,
+      "matched_fraction": 0.631578947368421,
+      "matched_wilson95": [
+        0.5312312475552954,
+        0.7216990541448431
+      ],
+      "drop": 0.1578947368421053,
+      "drop_ci95": [
+        0.0842105263157894,
+        0.23684210526315785
+      ],
+      "outcome": "plate inflates detection",
+      "lost_stream1": 16,
+      "gained_stream1": 2,
+      "kappa_streams": 0.8643503093764875
+    },
+    "gse306429_A549": {
+      "primary": true,
+      "n_units": 96,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 1.0,
+      "released_fraction_evaluable": 1.0,
+      "matched_fraction": 0.4114583333333333,
+      "matched_wilson95": [
+        0.3182789593518889,
+        0.5114510926645746
+      ],
+      "drop": 0.5885416666666667,
+      "drop_ci95": [
+        0.48958333333333337,
+        0.6822916666666667
+      ],
+      "outcome": "plate inflates detection",
+      "lost_stream1": 56,
+      "gained_stream1": 0,
+      "kappa_streams": 0.9354838709677419
+    },
+    "gse306429_CD34": {
+      "primary": true,
+      "n_units": 102,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 0.4215686274509804,
+      "released_fraction_evaluable": 0.4215686274509804,
+      "matched_fraction": 0.24019607843137256,
+      "matched_wilson95": [
+        0.16769430991415737,
+        0.3315567341423382
+      ],
+      "drop": 0.18137254901960784,
+      "drop_ci95": [
+        0.09803921568627455,
+        0.2696078431372549
+      ],
+      "outcome": "plate inflates detection",
+      "lost_stream1": 21,
+      "gained_stream1": 3,
+      "kappa_streams": 0.9731437598736178
+    },
+    "perturbmulti_rna": {
+      "primary": false,
+      "n_units": 110,
+      "n_not_evaluable": 1,
+      "released_fraction_all": 0.02727272727272727,
+      "released_fraction_evaluable": 0.01834862385321101,
+      "matched_fraction": 0.01834862385321101,
+      "matched_wilson95": [
+        0.005046362367343297,
+        0.06444457564998826
+      ],
+      "drop": 0.0,
+      "drop_ci95": [
+        0.0,
+        0.0
+      ],
+      "outcome": "plate does not materially change detection",
+      "lost_stream1": 0,
+      "gained_stream1": 0,
+      "kappa_streams": 1.0
+    },
+    "sciplex3_A549_24h": {
+      "primary": false,
+      "n_units": 495,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 0.07272727272727272,
+      "released_fraction_evaluable": 0.07272727272727272,
+      "matched_fraction": 0.044444444444444446,
+      "matched_wilson95": [
+        0.029531070586431587,
+        0.06637406715772387
+      ],
+      "drop": 0.028282828282828278,
+      "drop_ci95": [
+        0.005050505050505055,
+        0.051515151515151514
+      ],
+      "outcome": "inconclusive",
+      "lost_stream1": 25,
+      "gained_stream1": 13,
+      "kappa_streams": 0.5244956772334286
+    },
+    "sciplex3_K562_24h": {
+      "primary": false,
+      "n_units": 590,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 0.05254237288135593,
+      "released_fraction_evaluable": 0.05254237288135593,
+      "matched_fraction": 0.07711864406779662,
+      "matched_wilson95": [
+        0.05822369043340468,
+        0.10148469201776196
+      ],
+      "drop": -0.024576271186440686,
+      "drop_ci95": [
+        -0.0390042372881356,
+        -0.010169491525423728
+      ],
+      "outcome": "plate does not materially change detection",
+      "lost_stream1": 8,
+      "gained_stream1": 27,
+      "kappa_streams": 0.6787658802177865
+    },
+    "sciplex3_MCF7_24h": {
+      "primary": false,
+      "n_units": 735,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 0.053061224489795916,
+      "released_fraction_evaluable": 0.053061224489795916,
+      "matched_fraction": 0.05170068027210884,
+      "matched_wilson95": [
+        0.03789638509686115,
+        0.07016666126782647
+      ],
+      "drop": 0.001360544217687075,
+      "drop_ci95": [
+        -0.011564625850340134,
+        0.014285714285714284
+      ],
+      "outcome": "plate does not materially change detection",
+      "lost_stream1": 13,
+      "gained_stream1": 16,
+      "kappa_streams": 0.63946117274168
+    },
+    "tahoe100m_CVCL_0459": {
+      "primary": true,
+      "n_units": 1075,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 0.8725581395348837,
+      "released_fraction_evaluable": 0.8725581395348837,
+      "matched_fraction": 0.8353488372093023,
+      "matched_wilson95": [
+        0.8119923464819805,
+        0.8563171572963979
+      ],
+      "drop": 0.037209302325581395,
+      "drop_ci95": [
+        0.013488372093023226,
+        0.06046511627906981
+      ],
+      "outcome": "inconclusive",
+      "lost_stream1": 103,
+      "gained_stream1": 65,
+      "kappa_streams": 0.8173954073608053
+    },
+    "tahoe100m_CVCL_0480": {
+      "primary": true,
+      "n_units": 1075,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 0.6920930232558139,
+      "released_fraction_evaluable": 0.6920930232558139,
+      "matched_fraction": 0.6651162790697674,
+      "matched_wilson95": [
+        0.6363601057213598,
+        0.6926965847659138
+      ],
+      "drop": 0.026976744186046453,
+      "drop_ci95": [
+        0.001860465116279128,
+        0.05349999999999994
+      ],
+      "outcome": "inconclusive",
+      "lost_stream1": 127,
+      "gained_stream1": 105,
+      "kappa_streams": 0.7870452011854775
+    },
+    "tahoe100m_CVCL_0546": {
+      "primary": true,
+      "n_units": 1075,
+      "n_not_evaluable": 0,
+      "released_fraction_all": 0.7683720930232558,
+      "released_fraction_evaluable": 0.7683720930232558,
+      "matched_fraction": 0.6953488372093023,
+      "matched_wilson95": [
+        0.6671799233585457,
+        0.7221265836968204
+      ],
+      "drop": 0.07302325581395352,
+      "drop_ci95": [
+        0.04604651162790696,
+        0.09906976744186047
+      ],
+      "outcome": "inconclusive",
+      "lost_stream1": 154,
+      "gained_stream1": 75,
+      "kappa_streams": 0.8133730109290399
+    }
+  }
+}

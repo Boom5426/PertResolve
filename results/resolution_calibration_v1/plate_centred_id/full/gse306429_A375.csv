@@ -1,0 +1,96 @@
+perturbation,native_released,native_C,native_Cstar,k40_released,k40_C,k40_Cstar,detection_C
+AT9283 | 0.03,False,False,False,0.0,0.0,0.0,True
+AZ-23 | 0.3,False,False,False,0.2,0.1,0.1,True
+AZD-3514 | 1.0,False,False,False,0.1,0.0,0.0,True
+Apicidin | 0.03,False,False,False,0.0,0.0,0.0,False
+Apilimod | 1.0,True,False,True,0.1,0.5,0.6,True
+BI 2536 | 0.001,False,False,False,0.0,0.0,0.0,True
+BMS-536924 | 1.0,True,False,False,0.30000000000000004,0.5,0.5,True
+BRD-K76674262 | 0.01,False,False,False,0.0,0.0,0.0,True
+Bardoxolone | 0.3,True,True,True,0.7,0.9999999999999999,0.9999999999999999,True
+Bisindolylmaleimide II | 0.1,False,False,False,0.0,0.0,0.0,False
+Bortezomib | 0.003,False,False,False,0.0,0.0,0.0,True
+Brefeldin A | 0.01,False,False,False,0.0,0.0,0.0,False
+CGP-60474 | 0.01,False,False,False,0.0,0.0,0.0,True
+CLT-MCD-037 | 10.0,False,False,False,0.0,0.0,0.0,False
+CLT-MCD-046 | 0.5,False,False,False,0.0,0.0,0.0,True
+CPI-203 | 1.0,True,True,True,0.9999999999999999,0.9999999999999999,0.9999999999999999,True
+Calcitriol | 10.0,False,False,False,0.5,0.0,0.0,True
+Chaetocin | 0.003,False,False,False,0.0,0.0,0.0,False
+Crizotinib | 0.3,False,False,False,0.0,0.0,0.0,False
+Dabrafenib | 0.1,True,True,True,0.9999999999999999,0.9999999999999999,0.9999999999999999,True
+Decitabine | 1.0,True,False,False,0.0,0.0,0.0,False
+Dexamethasone | 10.0,False,False,False,0.0,0.0,0.0,False
+Dorsomorphin | 1.0,False,False,False,0.0,0.0,0.0,False
+Doxorubicin | 0.01,False,False,False,0.0,0.0,0.0,True
+Doxorubicin | 0.1,True,True,True,0.9999999999999999,0.9999999999999999,0.9999999999999999,True
+ERK5-IN-1 | 1.0,True,False,False,0.8999999999999999,0.2,0.1,True
+EX-527 | 3.0,False,False,False,0.0,0.0,0.0,True
+Etomoxir | 1.0,False,False,False,0.0,0.0,0.0,True
+Forskolin | 0.1,False,False,False,0.0,0.0,0.0,False
+GW-843682X | 0.01,False,False,False,0.0,0.0,0.0,False
+Geldanamycin | 0.01,False,False,False,0.0,0.0,0.0,True
+I-BET 762 | 0.1,False,False,False,0.30000000000000004,0.30000000000000004,0.30000000000000004,True
+I-BET 762 | 0.3,False,False,False,0.5,0.30000000000000004,0.30000000000000004,True
+I-BET 762 | 1.0,False,False,False,0.2,0.0,0.0,True
+I-BET151 | 0.1,False,False,False,0.4,0.4,0.4,True
+I-BET151 | 0.3,False,False,False,0.7,0.7,0.7,True
+I-BET151 | 1.0,False,False,False,0.7,0.6,0.6,True
+JNK-9L (JNK Inhibitor) | 0.03,False,False,False,0.0,0.0,0.0,True
+KI-8751 | 1.0,False,False,False,0.1,0.0,0.0,True
+LY-294002 | 0.1,False,False,False,0.7,0.7,0.7,True
+LY-294002 | 1.0,False,False,False,0.6,0.6,0.6,True
+LY2090314 | 0.1,False,False,False,0.30000000000000004,0.30000000000000004,0.30000000000000004,True
+LY2090314 | 1.0,False,False,False,0.7,0.7,0.7,True
+MK-2461 | 1.0,False,False,False,0.4,0.0,0.0,True
+NFkB Activation Inhibitor II | 1.0,False,False,False,0.0,0.0,0.0,False
+NVP-AUY922 | 0.003,False,False,False,0.0,0.0,0.0,True
+Neratinib | 0.1,False,False,False,0.1,0.0,0.0,True
+Niclosamide | 0.3,False,False,False,0.6,0.7,0.7,True
+PF-3758309 | 0.01,False,False,False,0.1,0.2,0.2,False
+PHA-793887 | 0.1,False,False,False,0.0,0.0,0.0,True
+Penfluridol | 1.0,False,False,False,0.0,0.0,0.0,True
+Pevonedistat | 0.01,False,False,False,0.1,0.0,0.0,True
+Pevonedistat | 0.03,False,False,False,0.0,0.0,0.0,True
+Pevonedistat | 0.1,True,False,False,0.7,0.6,0.6,True
+Phorbol-12-myristate-13-acetate | 0.0001,False,False,False,0.0,0.0,0.0,True
+Phorbol-12-myristate-13-acetate | 0.001,False,False,False,0.0,0.0,0.0,True
+Pifithrin-mu | 1.0,False,False,False,0.1,0.0,0.0,True
+Pomalidomide | 10.0,False,False,False,0.0,0.0,0.0,False
+Pomalidomide | 3.0,False,False,False,0.0,0.0,0.0,True
+Purmorphamine | 1.0,False,False,False,0.0,0.0,0.0,True
+QS-11 | 10.0,False,False,False,0.1,0.0,0.0,False
+RGFP966 | 1.0,False,False,False,0.0,0.0,0.0,True
+Rapamycin | 10.0,False,False,False,0.1,0.0,0.0,True
+Resveratrol | 3.0,False,False,False,0.0,0.0,0.0,True
+Rucaparib | 1.0,False,False,False,0.0,0.0,0.0,False
+SC26196 | 1.0,False,False,False,0.0,0.0,0.0,True
+SSR 69071 | 1.0,False,False,False,0.6,0.0,0.0,True
+Sapanisertib | 10.0,True,True,True,0.9999999999999999,0.9999999999999999,0.9999999999999999,True
+Selumetinib | 0.1,True,True,True,0.9999999999999999,0.9999999999999999,0.9999999999999999,True
+Serdemetan | 3.0,False,False,False,0.0,0.1,0.1,True
+Sildenafil | 3.0,False,False,False,0.0,0.0,0.0,False
+Sorafenib | 1.0,False,False,False,0.0,0.0,0.0,False
+Spebrutinib | 1.0,False,False,False,0.4,0.1,0.1,True
+Sunitinib | 1.0,False,False,False,0.30000000000000004,0.1,0.1,True
+Sunitinib Malate | 1.0,False,True,True,0.2,0.4,0.4,True
+T3364366 | 3.0,False,False,False,0.0,0.0,0.0,False
+TG-101348 | 0.3,False,False,False,0.0,0.0,0.0,False
+TWS-119 | 1.0,False,False,False,0.0,0.0,0.0,False
+Temsirolimus | 10.0,True,True,True,0.9999999999999999,0.7999999999999999,0.7999999999999999,True
+Tozasertib | 0.03,False,False,False,0.0,0.0,0.0,False
+UNC-0638 | 1.0,False,False,False,0.0,0.0,0.0,True
+VX-11e | 0.3,True,True,True,0.9999999999999999,0.8999999999999999,0.8999999999999999,True
+Veliparib | 10.0,False,False,False,0.1,0.1,0.1,True
+Withaferin A | 0.1,False,False,False,0.0,0.0,0.0,False
+Wortmannin | 1.0,False,False,False,0.0,0.0,0.0,True
+XMD8-92 | 1.0,False,False,False,0.4,0.1,0.1,True
+YM-155 | 0.01,False,False,False,0.0,0.1,0.1,True
+angiogenesis-inhibitor | 1.0,False,False,False,0.0,0.1,0.1,True
+belinostat | 0.1,False,False,False,0.0,0.0,0.0,True
+camptothecin | 0.01,True,True,True,0.9999999999999999,0.9999999999999999,0.9999999999999999,True
+digoxin | 0.01,False,False,False,0.0,0.0,0.0,False
+ibudilast | 3.0,False,False,False,0.1,0.0,0.0,True
+navitoclax | 1.0,False,False,False,0.30000000000000004,0.8999999999999999,0.8999999999999999,True
+panobinostat | 0.01,False,False,False,0.1,0.1,0.1,True
+ruxolitinib | 10.0,False,False,False,0.0,0.0,0.0,True

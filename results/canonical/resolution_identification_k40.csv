@@ -1,0 +1,32 @@
+dataset,arm,n,demonstration_subsample,detectable_fraction,identifiable_native,k,k40_status,n_draws,identifiable_k40,identifiable_k40_p10,identifiable_k40_p90,source_file
+gse306429_A549,additional,96,False,1,0.1041666667,40,computed,10,0.18125,0.1666666667,0.1989583333,results/resolution_panel_v2/v3/kcurve_gse306429_A549.json
+mcfarland,prespecified,10,True,0.9,0.2,40,pool below 40 (PREREG v3 rule T2),,,,,
+tahoe100m_CVCL_0459,additional,1075,False,0.8725581395,0.004651162791,40,computed,10,0.02846511628,0.02027906977,0.03590697674,results/resolution_panel_v2/v3/matched40_tahoe100m_CVCL_0459.json
+gse306429_A375,additional,95,False,0.7894736842,0.1473684211,40,computed,10,0.2189473684,0.1789473684,0.2852631579,results/resolution_panel_v2/v3/matched40_gse306429_A375.json
+tahoe100m_CVCL_0546,additional,1075,False,0.768372093,0,40,computed,10,0.003255813953,0.0009302325581,0.004744186047,results/resolution_panel_v2/v3/matched40_tahoe100m_CVCL_0546.json
+tahoe100m,prespecified,7,True,0.7142857143,0.4285714286,40,pool below 40 (PREREG v3 rule T2),,,,,
+tahoe100m_CVCL_0480,additional,1075,False,0.6920930233,0.0009302325581,40,computed,10,0.009674418605,0.004558139535,0.01506976744,results/resolution_panel_v2/v3/matched40_tahoe100m_CVCL_0480.json
+norman2019,prespecified,195,False,0.6871794872,0.005128205128,40,computed,10,0.03538461538,0.02512820513,0.04615384615,results/resolution_panel_v2/v3/kcurve_norman2019.json
+parse10m_Donor5,additional,90,False,0.6777777778,0,40,computed,10,0.003333333333,0,0.01111111111,results/resolution_calibration_v1/matched40/parse10m_Donor5.json
+replogle,prespecified,414,False,0.5120772947,0.01449275362,40,computed,10,0.05603864734,0.04033816425,0.07512077295,results/resolution_panel_v2/v3/kcurve_replogle.json
+adamson2016,prespecified,93,False,0.4838709677,0.03225806452,40,computed,10,0.04516129032,0.03225806452,0.06451612903,results/resolution_panel_v2/v3/matched40_adamson2016.json
+gse306429_CD34,additional,102,False,0.4215686275,0.04901960784,40,computed,10,0.1098039216,0.0862745098,0.1323529412,results/resolution_panel_v2/v3/matched40_gse306429_CD34.json
+parse10m_Donor12,additional,90,False,0.4111111111,0,40,computed,10,0.006666666667,0,0.01111111111,results/resolution_calibration_v1/matched40/parse10m_Donor12.json
+kolf_ipsc,additional,1500,False,0.312,0,40,computed,10,0.0003333333333,0,0.0006666666667,results/resolution_panel_v2/v3/kcurve_kolf_ipsc.json
+vcc_training,prespecified,139,False,0.2589928058,0.04316546763,40,computed,10,0.05395683453,0.04244604317,0.07338129496,results/resolution_calibration_v1/matched40/vcc_training.json
+parse10m_Donor1,additional,90,False,0.2555555556,0,40,computed,10,0.003333333333,0,0.01111111111,results/resolution_calibration_v1/matched40/parse10m_Donor1.json
+papalexi_protein,additional,23,False,0.2173913043,0,40,pool below 40 (PREREG v3 rule T2),,,,,
+perturbmulti_protein,additional,132,False,0.1818181818,0.01515151515,40,computed,10,0.025,0.01439393939,0.03863636364,results/resolution_panel_v2/v3/matched40_perturbmulti_protein.json
+frangieh_rna_Coculture,additional,159,False,0.09433962264,0,40,computed,10,0,0,0,results/resolution_panel_v2/v3/matched40_frangieh_rna_Coculture.json
+papalexi_rna,additional,23,False,0.08695652174,0,40,pool below 40 (PREREG v3 rule T2),,,,,
+sciplex3_A549_24h,additional,495,False,0.07272727273,0,40,computed,10,0,0,0,results/resolution_panel_v2/v3/matched40_sciplex3_A549_24h.json
+frangieh_protein_Coculture,additional,159,False,0.06918238994,0,40,computed,10,0,0,0,results/resolution_panel_v2/v3/matched40_frangieh_protein_Coculture.json
+sciplex3_MCF7_24h,additional,735,False,0.05306122449,0,40,computed,10,0.0001360544218,0,0.0001360544218,results/resolution_panel_v2/v3/matched40_sciplex3_MCF7_24h.json
+sciplex3_K562_24h,additional,590,False,0.05254237288,0,40,computed,10,0.001186440678,0,0.003898305085,results/resolution_panel_v2/v3/matched40_sciplex3_K562_24h.json
+frangieh_rna_IFNg,additional,179,False,0.03351955307,0,40,computed,10,0,0,0,results/resolution_panel_v2/v3/matched40_frangieh_rna_IFNg.json
+perturbmulti_rna,additional,110,False,0.02727272727,0.03636363636,40,computed,10,0.02909090909,0.02636363636,0.03636363636,results/resolution_panel_v2/v3/matched40_perturbmulti_rna.json
+frangieh_rna_Control,additional,87,False,0.02298850575,0.01149425287,40,computed,10,0.001149425287,0,0.001149425287,results/resolution_panel_v2/v3/matched40_frangieh_rna_Control.json
+xatlas_hek293t,additional,1500,False,0.014,0,40,computed,10,6.666666667e-05,0,6.666666667e-05,results/resolution_calibration_v1/matched40/xatlas_hek293t.json
+frangieh_protein_Control,additional,87,False,0.01149425287,0,40,computed,10,0,0,0,results/resolution_panel_v2/v3/matched40_frangieh_protein_Control.json
+xatlas_hct116,additional,1500,False,0.008,0,40,computed,10,0.001,0.0006666666667,0.001466666667,results/resolution_calibration_v1/matched40/xatlas_hct116.json
+frangieh_protein_IFNg,additional,179,False,0,0,40,computed,10,0,0,0,results/resolution_panel_v2/v3/matched40_frangieh_protein_IFNg.json

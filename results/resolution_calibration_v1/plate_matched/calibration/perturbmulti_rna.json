@@ -1,0 +1,84 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "calibration",
+  "config": "perturbmulti_rna",
+  "plate_column": {
+    "column": "batch",
+    "source": "obs"
+  },
+  "n_pseudo_units": 14,
+  "n_detected": 0,
+  "fpr": 0.0,
+  "wilson95": [
+    0.0,
+    0.2153108027376358
+  ],
+  "plates": [
+    {
+      "plate": "0",
+      "n_control": 55,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "1",
+      "n_control": 4,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "10",
+      "n_control": 1108,
+      "n_pseudo": 5,
+      "detected": 0
+    },
+    {
+      "plate": "2",
+      "n_control": 74,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "3",
+      "n_control": 75,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "4",
+      "n_control": 674,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "5",
+      "n_control": 691,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "6",
+      "n_control": 7,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "7",
+      "n_control": 118,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "8",
+      "n_control": 532,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "9",
+      "n_control": 823,
+      "n_pseudo": 3,
+      "detected": 0
+    }
+  ]
+}

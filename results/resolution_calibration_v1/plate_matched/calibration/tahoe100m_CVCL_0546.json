@@ -1,0 +1,102 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "calibration",
+  "config": "tahoe100m_CVCL_0546",
+  "plate_column": {
+    "column": "plate",
+    "source": "reconstructed plate"
+  },
+  "n_pseudo_units": 280,
+  "n_detected": 3,
+  "fpr": 0.010714285714285714,
+  "wilson95": [
+    0.003650387458337581,
+    0.031021992191849777
+  ],
+  "plates": [
+    {
+      "plate": "plate10_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 13535,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate11_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 12377,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate12_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 13221,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate13_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 8040,
+      "n_pseudo": 20,
+      "detected": 1
+    },
+    {
+      "plate": "plate14_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 6207,
+      "n_pseudo": 20,
+      "detected": 1
+    },
+    {
+      "plate": "plate1_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 10936,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate2_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 15050,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate3_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 4280,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate4_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 10620,
+      "n_pseudo": 20,
+      "detected": 1
+    },
+    {
+      "plate": "plate5_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 10766,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate6_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 13638,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate7_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 6399,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate8_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 14602,
+      "n_pseudo": 20,
+      "detected": 0
+    },
+    {
+      "plate": "plate9_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "n_control": 8317,
+      "n_pseudo": 20,
+      "detected": 0
+    }
+  ]
+}

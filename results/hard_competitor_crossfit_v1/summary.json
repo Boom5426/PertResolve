@@ -1,0 +1,336 @@
+{
+  "prereg": "docs/PREREG_HARD_COMPETITOR_CROSSFIT_v1.md",
+  "formal": true,
+  "genes": [
+    "TP53",
+    "KRAS",
+    "GATA1",
+    "JAK1"
+  ],
+  "n_seed": 15,
+  "fractions": [
+    2,
+    4
+  ],
+  "tau": 0.05,
+  "gate": {
+    "rows_compared": 3508,
+    "rows_unmatched": 0,
+    "max_abs_diff": 4.99341238358042e-07,
+    "n_seed_equal": true,
+    "passed": true,
+    "halves_bit_identical": true,
+    "blocks_disjoint": true,
+    "full_pool_difference_zero": true
+  },
+  "verdict": "MATERIAL",
+  "primary_cells": [
+    {
+      "gene": "GATA1",
+      "K": 5,
+      "n_var": 172,
+      "delta": -0.09123062015503877,
+      "delta_lo": -0.10140503875968992,
+      "delta_hi": -0.08183018410852715,
+      "outcome": "material"
+    },
+    {
+      "gene": "GATA1",
+      "K": 10,
+      "n_var": 172,
+      "delta": -0.07101636520241171,
+      "delta_lo": -0.07797211455641688,
+      "delta_hi": -0.0640390826873385,
+      "outcome": "material"
+    },
+    {
+      "gene": "GATA1",
+      "K": 20,
+      "n_var": 172,
+      "delta": -0.05770093839249286,
+      "delta_lo": -0.06234215626274991,
+      "delta_hi": -0.053141064871481014,
+      "outcome": "material"
+    },
+    {
+      "gene": "GATA1",
+      "K": 25,
+      "n_var": 172,
+      "delta": -0.05404554263565892,
+      "delta_lo": -0.05807574289405685,
+      "delta_hi": -0.04974927325581395,
+      "outcome": "inconclusive"
+    },
+    {
+      "gene": "GATA1",
+      "K": 45,
+      "n_var": 172,
+      "delta": -0.04525193798449612,
+      "delta_lo": -0.048797899048625804,
+      "delta_hi": -0.04167547568710359,
+      "outcome": "not material"
+    },
+    {
+      "gene": "GATA1",
+      "K": 90,
+      "n_var": 172,
+      "delta": -0.03208344220886683,
+      "delta_lo": -0.03452013108614233,
+      "delta_hi": -0.029531127515024826,
+      "outcome": "not material"
+    },
+    {
+      "gene": "JAK1",
+      "K": 5,
+      "n_var": 26,
+      "delta": -0.015384615384615382,
+      "delta_lo": -0.03782051282051281,
+      "delta_hi": -0.00032051282051282046,
+      "outcome": "not material"
+    },
+    {
+      "gene": "JAK1",
+      "K": 10,
+      "n_var": 26,
+      "delta": -0.010541310541310543,
+      "delta_lo": -0.024928774928774936,
+      "delta_hi": -0.0005698005698005699,
+      "outcome": "not material"
+    },
+    {
+      "gene": "JAK1",
+      "K": 20,
+      "n_var": 26,
+      "delta": -0.0028340080971659834,
+      "delta_lo": -0.007017543859649115,
+      "delta_hi": 0.0,
+      "outcome": "not material"
+    },
+    {
+      "gene": "JAK1",
+      "K": 25,
+      "n_var": 26,
+      "delta": -0.00042735042735041727,
+      "delta_lo": -0.001175213675213654,
+      "delta_hi": 0.0,
+      "outcome": "not material"
+    },
+    {
+      "gene": "KRAS",
+      "K": 5,
+      "n_var": 51,
+      "delta": -0.007026143790849674,
+      "delta_lo": -0.016830065359477127,
+      "delta_hi": 0.0029411764705882335,
+      "outcome": "not material"
+    },
+    {
+      "gene": "KRAS",
+      "K": 10,
+      "n_var": 51,
+      "delta": -0.0063180827886710235,
+      "delta_lo": -0.013580246913580235,
+      "delta_hi": 0.0013816267247639743,
+      "outcome": "not material"
+    },
+    {
+      "gene": "KRAS",
+      "K": 20,
+      "n_var": 51,
+      "delta": 0.0007911936704506361,
+      "delta_lo": -0.0035775713794289764,
+      "delta_hi": 0.005228758169934638,
+      "outcome": "not material"
+    },
+    {
+      "gene": "KRAS",
+      "K": 25,
+      "n_var": 51,
+      "delta": 0.0014705882352941326,
+      "delta_lo": -0.0022065631808278743,
+      "delta_hi": 0.005256672113289769,
+      "outcome": "not material"
+    },
+    {
+      "gene": "KRAS",
+      "K": 45,
+      "n_var": 51,
+      "delta": 0.0014111705288175826,
+      "delta_lo": -0.0007430926916220966,
+      "delta_hi": 0.003595142602495541,
+      "outcome": "not material"
+    },
+    {
+      "gene": "KRAS",
+      "K": 90,
+      "n_var": 51,
+      "delta": 0.0006021884409194558,
+      "delta_lo": 0.00029375045898510585,
+      "delta_hi": 0.0009179701843284198,
+      "outcome": "not material"
+    },
+    {
+      "gene": "TP53",
+      "K": 5,
+      "n_var": 59,
+      "delta": 0.016525423728813566,
+      "delta_lo": 0.009039548022598876,
+      "delta_hi": 0.023873587570621458,
+      "outcome": "not material"
+    },
+    {
+      "gene": "TP53",
+      "K": 10,
+      "n_var": 59,
+      "delta": 0.015568110483364728,
+      "delta_lo": 0.010043942247332087,
+      "delta_hi": 0.021155053358443185,
+      "outcome": "not material"
+    },
+    {
+      "gene": "TP53",
+      "K": 20,
+      "n_var": 59,
+      "delta": 0.012013083556348496,
+      "delta_lo": 0.008325156110615515,
+      "delta_hi": 0.01567053226286054,
+      "outcome": "not material"
+    },
+    {
+      "gene": "TP53",
+      "K": 25,
+      "n_var": 59,
+      "delta": 0.009557438794726925,
+      "delta_lo": 0.006143479284369101,
+      "delta_hi": 0.013159133709981162,
+      "outcome": "not material"
+    },
+    {
+      "gene": "TP53",
+      "K": 45,
+      "n_var": 59,
+      "delta": 0.007357473035439134,
+      "delta_lo": 0.005624036979969172,
+      "delta_hi": 0.009322033898305075,
+      "outcome": "not material"
+    },
+    {
+      "gene": "TP53",
+      "K": 90,
+      "n_var": 59,
+      "delta": 0.0008760236145496116,
+      "delta_lo": 0.00046324509617215877,
+      "delta_hi": 0.0013013394274106384,
+      "outcome": "not material"
+    }
+  ],
+  "depth_qualifier": {
+    "GATA1": {
+      "max_abs_delta_f2": 0.09123062015503877,
+      "max_abs_delta_f4": 0.11012596899224807,
+      "non_increasing": true
+    },
+    "JAK1": {
+      "max_abs_delta_f2": 0.015384615384615382,
+      "max_abs_delta_f4": 0.022115384615384617,
+      "non_increasing": true
+    },
+    "KRAS": {
+      "max_abs_delta_f2": 0.007026143790849674,
+      "max_abs_delta_f4": 0.02026143790849673,
+      "non_increasing": true
+    },
+    "TP53": {
+      "max_abs_delta_f2": 0.016525423728813566,
+      "max_abs_delta_f4": 0.016101694915254244,
+      "non_increasing": true
+    }
+  },
+  "depth_non_increasing_all": true,
+  "decline_full_minus_k5": {
+    "released": {
+      "GATA1": {
+        "n_var": 172,
+        "decline": 0.08237544811103963,
+        "lo": 0.07151693246928331,
+        "hi": 0.09290102108036888
+      },
+      "JAK1": {
+        "n_var": 26,
+        "decline": 0.36200000000000004,
+        "lo": 0.2495884615384616,
+        "hi": 0.4711070512820513
+      },
+      "KRAS": {
+        "n_var": 51,
+        "decline": 0.021967248437836658,
+        "lo": 0.009324229691876757,
+        "hi": 0.0350428248222366
+      },
+      "TP53": {
+        "n_var": 59,
+        "decline": -0.032014095171530095,
+        "lo": -0.044620755431300604,
+        "hi": -0.019685698060457828
+      }
+    },
+    "reuse": {
+      "GATA1": {
+        "n_var": 172,
+        "decline": 0.10535799093053894,
+        "lo": 0.09693175115666268,
+        "hi": 0.1137913640959647
+      },
+      "JAK1": {
+        "n_var": 26,
+        "decline": 0.3606153846153846,
+        "lo": 0.2583474358974359,
+        "hi": 0.4643855769230769
+      },
+      "KRAS": {
+        "n_var": 51,
+        "decline": 0.011421748186454061,
+        "lo": 0.00286396609926021,
+        "hi": 0.02022215937657113
+      },
+      "TP53": {
+        "n_var": 59,
+        "decline": -0.024775758634748686,
+        "lo": -0.03377100442658281,
+        "hi": -0.015964601898771053
+      }
+    },
+    "crossfit": {
+      "GATA1": {
+        "n_var": 172,
+        "decline": 0.014127370775500197,
+        "lo": 0.005522398849465324,
+        "hi": 0.023179874452308718
+      },
+      "JAK1": {
+        "n_var": 26,
+        "decline": 0.3452307692307693,
+        "lo": 0.2343169871794872,
+        "hi": 0.4502788461538461
+      },
+      "KRAS": {
+        "n_var": 51,
+        "decline": 0.004395604395604388,
+        "lo": -0.006008986928104586,
+        "hi": 0.014340434891905457
+      },
+      "TP53": {
+        "n_var": 59,
+        "decline": -0.008250334905935118,
+        "lo": -0.01689130846292737,
+        "hi": 0.0002804109150212387
+      }
+    }
+  },
+  "code_sha256": {
+    "scripts/analysis/hard_competitor_crossfit.py": "4e8b4d0ac06a8133f8eb042773204ecbe267eb78cb8e75315b0d4b991f55aa87",
+    "scripts/analysis/candidate_matched_pds.py": "546e877c6ce111e64959219c13dbcb67202a96936b4f046e106f17f9fed3618d",
+    "alleleperturb/paths.py": "e1619671a73d68a79bc129fe28f11b34db44be459ef3bb04d3a056454f4ec6cf",
+    "<external-data-root>/NUS/VCCompass/hard_competitor_crossfit_v1/code/repo/scripts/analysis/harness.py": "a056e44570c9e99e3e6dfbda956075b5a80c358daaa7b702d25f69c9848092a9"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "matched",
+  "config": "sciplex3_MCF7_24h",
+  "plate_column": {
+    "column": "plate",
+    "source": "obs"
+  },
+  "n_units": 735,
+  "n_not_evaluable": 0,
+  "released_fraction_all": 0.053061224489795916,
+  "released_fraction_evaluable": 0.053061224489795916,
+  "matched_fraction": 0.05170068027210884,
+  "matched_wilson95": [
+    0.03789638509686115,
+    0.07016666126782647
+  ],
+  "per_stream": {
+    "1": {
+      "n_not_evaluable": 0,
+      "fraction_on_evaluable": 0.05714285714285714
+    },
+    "2": {
+      "n_not_evaluable": 0,
+      "fraction_on_evaluable": 0.04625850340136054
+    }
+  },
+  "kappa_streams": 0.63946117274168,
+  "drop": 0.001360544217687075,
+  "drop_ci95": [
+    -0.011564625850340134,
+    0.014285714285714284
+  ],
+  "outcome": "plate does not materially change detection",
+  "lost_stream1": 13,
+  "gained_stream1": 16,
+  "d_self_bit_identical_to_released": true,
+  "primary": false
+}

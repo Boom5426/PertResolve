@@ -1,0 +1,111 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "calibration",
+  "config": "sciplex3_K562_24h",
+  "plate_column": {
+    "column": "plate",
+    "source": "obs"
+  },
+  "n_pseudo_units": 0,
+  "n_detected": 0,
+  "fpr": null,
+  "wilson95": null,
+  "plates": [
+    {
+      "plate": "plate1",
+      "n_control": 277,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate2",
+      "n_control": 264,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate25",
+      "n_control": 252,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate26",
+      "n_control": 232,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate27",
+      "n_control": 235,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate28",
+      "n_control": 224,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate29",
+      "n_control": 239,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate3",
+      "n_control": 228,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate30",
+      "n_control": 238,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate31",
+      "n_control": 234,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate32",
+      "n_control": 214,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate4",
+      "n_control": 270,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate5",
+      "n_control": 299,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate6",
+      "n_control": 248,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate7",
+      "n_control": 284,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate8",
+      "n_control": 197,
+      "n_pseudo": 0,
+      "detected": 0
+    }
+  ]
+}

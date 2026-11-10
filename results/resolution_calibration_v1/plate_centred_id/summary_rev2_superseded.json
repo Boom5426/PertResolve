@@ -1,0 +1,631 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_CENTRED_ID_v1.md",
+  "full": {
+    "gse306429_A375": {
+      "primary": true,
+      "n": 95,
+      "G1": "PASS",
+      "G2": {
+        "f_released": 0.7894736842105263,
+        "f_C": 0.7473684210526316,
+        "f_M": 0.631578947368421,
+        "abs_diff": 0.11578947368421055,
+        "verdict": "FAIL"
+      },
+      "reliability_r": 0.04792600133890181,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.21894736842105264,
+        "C": 0.19157894736842104,
+        "Cstar": 0.19157894736842104
+      },
+      "native": {
+        "released": 0.14736842105263157,
+        "C": 0.10526315789473684,
+        "Cstar": 0.11578947368421053
+      },
+      "D": 0.027368421052631625,
+      "D_ci95": [
+        -0.005263157894736803,
+        0.06421052631578944
+      ],
+      "outcome": "inconclusive",
+      "carries_decision": false
+    },
+    "gse306429_A549": {
+      "primary": true,
+      "n": 96,
+      "G1": "PASS",
+      "G2": {
+        "f_released": 1.0,
+        "f_C": 0.5520833333333334,
+        "f_M": 0.4114583333333333,
+        "abs_diff": 0.14062500000000006,
+        "verdict": "FAIL"
+      },
+      "reliability_r": 0.08240145054314209,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.18125,
+        "C": 0.121875,
+        "Cstar": 0.12083333333333335
+      },
+      "native": {
+        "released": 0.10416666666666667,
+        "C": 0.0625,
+        "Cstar": 0.0625
+      },
+      "D": 0.06041666666666666,
+      "D_ci95": [
+        0.03125000000000003,
+        0.09166666666666667
+      ],
+      "outcome": "inconclusive",
+      "carries_decision": false
+    },
+    "gse306429_CD34": {
+      "primary": true,
+      "n": 102,
+      "G1": "PASS",
+      "G2": {
+        "f_released": 0.4215686274509804,
+        "f_C": 0.24509803921568626,
+        "f_M": 0.24019607843137256,
+        "abs_diff": 0.004901960784313708,
+        "verdict": "PASS"
+      },
+      "reliability_r": 0.03569907827963264,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.10980392156862746,
+        "C": 0.04803921568627452,
+        "Cstar": 0.04607843137254902
+      },
+      "native": {
+        "released": 0.049019607843137254,
+        "C": 0.0392156862745098,
+        "Cstar": 0.0392156862745098
+      },
+      "D": 0.06372549019607843,
+      "D_ci95": [
+        0.036274509803921565,
+        0.09705882352941175
+      ],
+      "outcome": "inconclusive",
+      "carries_decision": true
+    },
+    "perturbmulti_rna": {
+      "primary": false,
+      "n": 110,
+      "G1": "PASS",
+      "G2": null,
+      "reliability_r": 15.5086871832178,
+      "reliability_flag": true,
+      "k40": {
+        "released": 0.02909090909090909,
+        "C": 0.016363636363636365,
+        "Cstar": 0.015454545454545453
+      },
+      "native": {
+        "released": 0.03636363636363636,
+        "C": 0.00909090909090909,
+        "Cstar": 0.01818181818181818
+      },
+      "D": 0.013636363636363637,
+      "D_ci95": [
+        0.0,
+        0.03545454545454545
+      ],
+      "outcome": "not material",
+      "carries_decision": false
+    },
+    "sciplex3_A549_24h": {
+      "primary": false,
+      "n": 495,
+      "G1": "PASS",
+      "G2": null,
+      "reliability_r": 0.5362191185909392,
+      "reliability_flag": true,
+      "k40": {
+        "released": 0.0,
+        "C": 0.00040404040404040404,
+        "Cstar": 0.00020202020202020202
+      },
+      "native": {
+        "released": 0.0,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "D": -0.00020202020202020202,
+      "D_ci95": [
+        -0.0006060606060606062,
+        0.0
+      ],
+      "outcome": "not material",
+      "carries_decision": false
+    },
+    "sciplex3_K562_24h": {
+      "primary": false,
+      "n": 590,
+      "G1": "PASS",
+      "G2": null,
+      "reliability_r": 0.7073202595330291,
+      "reliability_flag": true,
+      "k40": {
+        "released": 0.0011864406779661016,
+        "C": 0.0005084745762711864,
+        "Cstar": 0.0005084745762711864
+      },
+      "native": {
+        "released": 0.0,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "D": 0.0006779661016949153,
+      "D_ci95": [
+        0.00016949152542372874,
+        0.0013559322033898308
+      ],
+      "outcome": "not material",
+      "carries_decision": false
+    },
+    "sciplex3_MCF7_24h": {
+      "primary": false,
+      "n": 735,
+      "G1": "PASS",
+      "G2": null,
+      "reliability_r": 0.16305019203076962,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.00013605442176870748,
+        "C": 0.0004081632653061224,
+        "Cstar": 0.0005442176870748299
+      },
+      "native": {
+        "released": 0.0,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "D": -0.00040816326530612246,
+      "D_ci95": [
+        -0.0009523809523809523,
+        0.0
+      ],
+      "outcome": "not material",
+      "carries_decision": false
+    },
+    "tahoe100m_CVCL_0459": {
+      "primary": true,
+      "n": 1075,
+      "G1": "PASS",
+      "G2": {
+        "f_released": 0.8725581395348837,
+        "f_C": 0.8837209302325582,
+        "f_M": 0.8353488372093023,
+        "abs_diff": 0.04837209302325585,
+        "verdict": "PASS"
+      },
+      "reliability_r": 0.01177518247860001,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.02846511627906977,
+        "C": 0.04158139534883721,
+        "Cstar": 0.04130232558139534
+      },
+      "native": {
+        "released": 0.004651162790697674,
+        "C": 0.0037209302325581397,
+        "Cstar": 0.0037209302325581397
+      },
+      "D": -0.01283720930232558,
+      "D_ci95": [
+        -0.01934883720930232,
+        -0.006602325581395355
+      ],
+      "outcome": "not material",
+      "carries_decision": true
+    },
+    "tahoe100m_CVCL_0480": {
+      "primary": true,
+      "n": 1075,
+      "G1": "PASS",
+      "G2": {
+        "f_released": 0.6920930232558139,
+        "f_C": 0.7265116279069768,
+        "f_M": 0.6651162790697674,
+        "abs_diff": 0.06139534883720932,
+        "verdict": "FAIL"
+      },
+      "reliability_r": 0.01772020080287534,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.009674418604651163,
+        "C": 0.018046511627906974,
+        "Cstar": 0.017767441860465118
+      },
+      "native": {
+        "released": 0.0009302325581395349,
+        "C": 0.0009302325581395349,
+        "Cstar": 0.0009302325581395349
+      },
+      "D": -0.008093023255813955,
+      "D_ci95": [
+        -0.012651162790697675,
+        -0.004
+      ],
+      "outcome": "not material",
+      "carries_decision": false
+    },
+    "tahoe100m_CVCL_0546": {
+      "primary": true,
+      "n": 1075,
+      "G1": "PASS",
+      "G2": {
+        "f_released": 0.7683720930232558,
+        "f_C": 0.7609302325581395,
+        "f_M": 0.6953488372093023,
+        "abs_diff": 0.06558139534883722,
+        "verdict": "FAIL"
+      },
+      "reliability_r": 0.007233455497242774,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.0032558139534883722,
+        "C": 0.0048372093023255815,
+        "Cstar": 0.0048372093023255815
+      },
+      "native": {
+        "released": 0.0,
+        "C": 0.0009302325581395349,
+        "Cstar": 0.0009302325581395349
+      },
+      "D": -0.0015813953488372084,
+      "D_ci95": [
+        -0.0033488372093023254,
+        4.445228907189977e-19
+      ],
+      "outcome": "not material",
+      "carries_decision": false
+    }
+  },
+  "depth": {
+    "gse306429_A375_d100": {
+      "config": "gse306429_A375",
+      "depth": 100,
+      "n": 82,
+      "G1": "PASS",
+      "reliability_r": 0.0928290800535883,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.2951219512195122,
+        "C": 0.2597560975609757,
+        "Cstar": 0.26097560975609757
+      },
+      "native": {
+        "released": 0.2073170731707317,
+        "C": 0.18292682926829268,
+        "Cstar": 0.18292682926829268
+      },
+      "D": 0.03414634146341461,
+      "D_ci95": [
+        -0.013414634146341392,
+        0.0817073170731707
+      ],
+      "outcome": "inconclusive",
+      "primary": true,
+      "carries_decision": true
+    },
+    "gse306429_A375_d200": {
+      "config": "gse306429_A375",
+      "depth": 200,
+      "n": 82,
+      "G1": "PASS",
+      "reliability_r": 0.19616193550789307,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.5573170731707318,
+        "C": 0.4878048780487806,
+        "Cstar": 0.48048780487804876
+      },
+      "native": {
+        "released": 0.45121951219512196,
+        "C": 0.35365853658536583,
+        "Cstar": 0.34146341463414637
+      },
+      "D": 0.07682926829268288,
+      "D_ci95": [
+        0.032926829268292546,
+        0.12439024390243908
+      ],
+      "outcome": "inconclusive",
+      "primary": true,
+      "carries_decision": true
+    },
+    "gse306429_A375_d25": {
+      "config": "gse306429_A375",
+      "depth": 25,
+      "n": 82,
+      "G1": "PASS",
+      "reliability_r": 0.023629471883525592,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.08536585365853658,
+        "C": 0.052439024390243894,
+        "Cstar": 0.052439024390243894
+      },
+      "native": {
+        "released": 0.06097560975609756,
+        "C": 0.012195121951219513,
+        "Cstar": 0.012195121951219513
+      },
+      "D": 0.03292682926829269,
+      "D_ci95": [
+        0.008536585365853666,
+        0.06463414634146342
+      ],
+      "outcome": "inconclusive",
+      "primary": true,
+      "carries_decision": true
+    },
+    "gse306429_A375_d50": {
+      "config": "gse306429_A375",
+      "depth": 50,
+      "n": 82,
+      "G1": "PASS",
+      "reliability_r": 0.04711259238626308,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.15121951219512195,
+        "C": 0.125609756097561,
+        "Cstar": 0.125609756097561
+      },
+      "native": {
+        "released": 0.10975609756097561,
+        "C": 0.06097560975609756,
+        "Cstar": 0.06097560975609756
+      },
+      "D": 0.02560975609756097,
+      "D_ci95": [
+        0.0024390243902438907,
+        0.05121951219512194
+      ],
+      "outcome": "inconclusive",
+      "primary": true,
+      "carries_decision": true
+    },
+    "gse306429_CD34_d100": {
+      "config": "gse306429_CD34",
+      "depth": 100,
+      "n": 90,
+      "G1": "PASS",
+      "reliability_r": 0.07140763954848835,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.09777777777777777,
+        "C": 0.0611111111111111,
+        "Cstar": 0.05888888888888889
+      },
+      "native": {
+        "released": 0.044444444444444446,
+        "C": 0.022222222222222223,
+        "Cstar": 0.022222222222222223
+      },
+      "D": 0.03888888888888888,
+      "D_ci95": [
+        0.015555555555555566,
+        0.06888888888888887
+      ],
+      "outcome": "inconclusive",
+      "primary": true,
+      "carries_decision": true
+    },
+    "gse306429_CD34_d200": {
+      "config": "gse306429_CD34",
+      "depth": 200,
+      "n": 90,
+      "G1": "PASS",
+      "reliability_r": 0.14257936050304448,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.21222222222222223,
+        "C": 0.15777777777777774,
+        "Cstar": 0.16111111111111112
+      },
+      "native": {
+        "released": 0.16666666666666666,
+        "C": 0.1111111111111111,
+        "Cstar": 0.12222222222222222
+      },
+      "D": 0.05111111111111108,
+      "D_ci95": [
+        0.012222222222222218,
+        0.09444444444444441
+      ],
+      "outcome": "inconclusive",
+      "primary": true,
+      "carries_decision": true
+    },
+    "gse306429_CD34_d25": {
+      "config": "gse306429_CD34",
+      "depth": 25,
+      "n": 90,
+      "G1": "PASS",
+      "reliability_r": 0.017665832819001512,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.006666666666666666,
+        "C": 0.005555555555555556,
+        "Cstar": 0.0044444444444444444
+      },
+      "native": {
+        "released": 0.0,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "D": 0.002222222222222222,
+      "D_ci95": [
+        -0.0066666666666666645,
+        0.013333333333333332
+      ],
+      "outcome": "not material",
+      "primary": true,
+      "carries_decision": true
+    },
+    "gse306429_CD34_d50": {
+      "config": "gse306429_CD34",
+      "depth": 50,
+      "n": 90,
+      "G1": "PASS",
+      "reliability_r": 0.033346124840142786,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.012222222222222221,
+        "C": 0.01888888888888889,
+        "Cstar": 0.01888888888888889
+      },
+      "native": {
+        "released": 0.011111111111111112,
+        "C": 0.011111111111111112,
+        "Cstar": 0.011111111111111112
+      },
+      "D": -0.006666666666666666,
+      "D_ci95": [
+        -0.016666666666666666,
+        0.001111111111111113
+      ],
+      "outcome": "not material",
+      "primary": true,
+      "carries_decision": true
+    },
+    "sciplex3_MCF7_24h_d100": {
+      "config": "sciplex3_MCF7_24h",
+      "depth": 100,
+      "n": 561,
+      "G1": "PASS",
+      "reliability_r": 0.38773409726939123,
+      "reliability_flag": true,
+      "k40": {
+        "released": 0.0005347593582887701,
+        "C": 0.0008912655971479499,
+        "Cstar": 0.0010695187165775401
+      },
+      "native": {
+        "released": 0.0,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "D": -0.00053475935828877,
+      "D_ci95": [
+        -0.0016042780748663098,
+        0.00035650623885917986
+      ],
+      "outcome": "not material",
+      "primary": false,
+      "carries_decision": false
+    },
+    "sciplex3_MCF7_24h_d25": {
+      "config": "sciplex3_MCF7_24h",
+      "depth": 25,
+      "n": 561,
+      "G1": "PASS",
+      "reliability_r": 0.09563987457296648,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.0,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "native": {
+        "released": 0.0,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "D": 0.0,
+      "D_ci95": [
+        0.0,
+        0.0
+      ],
+      "outcome": "not material",
+      "primary": false,
+      "carries_decision": false
+    },
+    "sciplex3_MCF7_24h_d50": {
+      "config": "sciplex3_MCF7_24h",
+      "depth": 50,
+      "n": 561,
+      "G1": "PASS",
+      "reliability_r": 0.18242153560257893,
+      "reliability_flag": false,
+      "k40": {
+        "released": 0.00017825311942959,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "native": {
+        "released": 0.0,
+        "C": 0.0,
+        "Cstar": 0.0
+      },
+      "D": 0.00017825311942959004,
+      "D_ci95": [
+        0.0,
+        0.0005347593582887702
+      ],
+      "outcome": "not material",
+      "primary": false,
+      "carries_decision": false
+    }
+  },
+  "rise": {
+    "gse306429_A375": {
+      "released": {
+        "rise": 0.4060975609756097,
+        "ci95": [
+          0.33048780487804885,
+          0.48048780487804876
+        ]
+      },
+      "C": {
+        "rise": 0.36219512195121945,
+        "ci95": [
+          0.2877743902439024,
+          0.44024390243902434
+        ]
+      },
+      "Cstar": {
+        "rise": 0.3548780487804878,
+        "ci95": [
+          0.2804878048780487,
+          0.4317073170731706
+        ]
+      },
+      "survives_plate_centring": true,
+      "carries_decision": true
+    },
+    "gse306429_CD34": {
+      "released": {
+        "rise": 0.19999999999999998,
+        "ci95": [
+          0.13441666666666666,
+          0.27113888888888876
+        ]
+      },
+      "C": {
+        "rise": 0.13888888888888887,
+        "ci95": [
+          0.08555555555555555,
+          0.1955555555555556
+        ]
+      },
+      "Cstar": {
+        "rise": 0.14222222222222222,
+        "ci95": [
+          0.09,
+          0.1966944444444443
+        ]
+      },
+      "survives_plate_centring": true,
+      "carries_decision": true
+    }
+  }
+}

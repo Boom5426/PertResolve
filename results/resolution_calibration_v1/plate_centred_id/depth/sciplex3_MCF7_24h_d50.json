@@ -1,0 +1,94 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_CENTRED_ID_v1.md",
+  "arm": "depth",
+  "config": "sciplex3_MCF7_24h_d50",
+  "n_units": 561,
+  "depth": 50,
+  "eta2_released": 8802.797909851024,
+  "eta2_centred": 8746.64651587844,
+  "reliability_r": 0.18242153560257893,
+  "reliability_flag": false,
+  "native": {
+    "released": 0.0,
+    "C": 0.0,
+    "Cstar": 0.0
+  },
+  "k40": {
+    "released": 0.00017825311942959,
+    "C": 0.0,
+    "Cstar": 0.0
+  },
+  "k40_per_draw": {
+    "released": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0017825311942959,
+      0.0
+    ],
+    "C": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Cstar": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "gate_G1": {
+    "n_ok": true,
+    "native_ok": true,
+    "draws_ok": true,
+    "native_replayed": 0.0,
+    "native_reference": 0.0,
+    "draws_replayed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0017825311942959,
+      0.0
+    ],
+    "draws_reference": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0017825311942959,
+      0.0
+    ],
+    "reference": "results/resolution_panel_v2/depthsweep/depth50_sciplex3_MCF7_24h.json",
+    "verdict": "PASS"
+  },
+  "cohort_min_cells": 400,
+  "seconds": 1.0290279388427734
+}

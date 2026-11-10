@@ -1,0 +1,66 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "calibration",
+  "config": "gse306429_CD34",
+  "plate_column": {
+    "column": "plate",
+    "source": "obs"
+  },
+  "n_pseudo_units": 83,
+  "n_detected": 1,
+  "fpr": 0.012048192771084338,
+  "wilson95": [
+    0.0021299774281082692,
+    0.06513580668032404
+  ],
+  "plates": [
+    {
+      "plate": "ILD1-011",
+      "n_control": 3654,
+      "n_pseudo": 17,
+      "detected": 0
+    },
+    {
+      "plate": "ILD1-012",
+      "n_control": 3425,
+      "n_pseudo": 16,
+      "detected": 1
+    },
+    {
+      "plate": "ILD1-017",
+      "n_control": 2487,
+      "n_pseudo": 11,
+      "detected": 0
+    },
+    {
+      "plate": "ILD1-020",
+      "n_control": 3310,
+      "n_pseudo": 16,
+      "detected": 0
+    },
+    {
+      "plate": "ILD2-001",
+      "n_control": 1339,
+      "n_pseudo": 6,
+      "detected": 0
+    },
+    {
+      "plate": "ILD2-002",
+      "n_control": 1427,
+      "n_pseudo": 6,
+      "detected": 0
+    },
+    {
+      "plate": "ILD2-027",
+      "n_control": 1230,
+      "n_pseudo": 5,
+      "detected": 0
+    },
+    {
+      "plate": "ILD2-028",
+      "n_control": 1482,
+      "n_pseudo": 6,
+      "detected": 0
+    }
+  ]
+}

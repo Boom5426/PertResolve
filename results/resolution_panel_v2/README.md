@@ -12,6 +12,20 @@ Frozen protocol: `docs/PREREG_RESOLUTION_PANEL_v2.md`. Read it before reading an
 here. Runner: `scripts/analysis/resolution_panel_v2.py`. Compute is remote; these files are
 the synced outputs.
 
+**Read per-perturbation detection calls for eight configurations only.** Across five
+independent sets of cell partitions (arm REPRO of
+`results/resolution_calibration_v1/calibration_summary.json`), the per-perturbation detection
+calls agree with mean Cohen's kappa of at least 0.6, the prespecified threshold, in
+`adamson2016`, `gse306429_A375`, `norman2019`, `papalexi_protein`, `parse10m_Donor5`,
+`perturbmulti_rna`, `replogle` and `vcc_training`. In the other 21 full configurations a
+perturbation's call can change with the cell partition while the configuration's fraction does
+not, so only the fraction is interpreted there; the manuscript reports per-perturbation calls
+for the eight alone (Methods). The `*_units.csv` files of the other configurations stay here
+because the configuration-level fractions are computed from them. Per configuration,
+`kappa_detection` and `unit_calls_reportable` are in
+`results/canonical/resolution_detection_intervals.csv`. GSE306429 per-perturbation calls also
+carry plate effects (`results/resolution_calibration_v1/plate_matched/`).
+
 One dataset is one (resource, stratum) pair. Each run emits `<name>.json` (scalars plus the
 provenance of that run) and `<name>_units.csv` (per-perturbation detection, identification
 and their conjunction, which is what makes the jointly evaluable fraction derivable).

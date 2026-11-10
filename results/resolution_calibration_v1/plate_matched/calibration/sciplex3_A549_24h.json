@@ -1,0 +1,114 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "calibration",
+  "config": "sciplex3_A549_24h",
+  "plate_column": {
+    "column": "plate",
+    "source": "obs"
+  },
+  "n_pseudo_units": 2,
+  "n_detected": 0,
+  "fpr": 0.0,
+  "wilson95": [
+    0.0,
+    0.6576197724933469
+  ],
+  "plates": [
+    {
+      "plate": "plate10",
+      "n_control": 156,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate11",
+      "n_control": 202,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate12",
+      "n_control": 187,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate13",
+      "n_control": 219,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate14",
+      "n_control": 196,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate15",
+      "n_control": 223,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate16",
+      "n_control": 221,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate33",
+      "n_control": 324,
+      "n_pseudo": 1,
+      "detected": 0
+    },
+    {
+      "plate": "plate34",
+      "n_control": 291,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate35",
+      "n_control": 281,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate36",
+      "n_control": 300,
+      "n_pseudo": 1,
+      "detected": 0
+    },
+    {
+      "plate": "plate37",
+      "n_control": 279,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate38",
+      "n_control": 245,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate39",
+      "n_control": 267,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate40",
+      "n_control": 236,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate9",
+      "n_control": 146,
+      "n_pseudo": 0,
+      "detected": 0
+    }
+  ]
+}

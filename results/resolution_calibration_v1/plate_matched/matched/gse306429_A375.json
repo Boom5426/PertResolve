@@ -1,0 +1,39 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "matched",
+  "config": "gse306429_A375",
+  "plate_column": {
+    "column": "plate",
+    "source": "obs"
+  },
+  "n_units": 95,
+  "n_not_evaluable": 0,
+  "released_fraction_all": 0.7894736842105263,
+  "released_fraction_evaluable": 0.7894736842105263,
+  "matched_fraction": 0.631578947368421,
+  "matched_wilson95": [
+    0.5312312475552954,
+    0.7216990541448431
+  ],
+  "per_stream": {
+    "1": {
+      "n_not_evaluable": 0,
+      "fraction_on_evaluable": 0.6421052631578947
+    },
+    "2": {
+      "n_not_evaluable": 0,
+      "fraction_on_evaluable": 0.6210526315789474
+    }
+  },
+  "kappa_streams": 0.8643503093764875,
+  "drop": 0.1578947368421053,
+  "drop_ci95": [
+    0.0842105263157894,
+    0.23684210526315785
+  ],
+  "outcome": "plate inflates detection",
+  "lost_stream1": 16,
+  "gained_stream1": 2,
+  "d_self_bit_identical_to_released": true,
+  "primary": true
+}

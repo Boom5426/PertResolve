@@ -1,0 +1,591 @@
+perturbation,evaluable,released,matched_stream1,matched_stream2,n_plates
+(+)-JQ1 | 10.0,True,True,True,True,2
+(+)-JQ1 | 100.0,True,False,False,False,2
+2-Methoxyestradiol (2-MeOE2) | 10.0,True,False,False,False,2
+2-Methoxyestradiol (2-MeOE2) | 100.0,True,False,False,False,2
+A-366 | 10.0,True,False,False,False,2
+A-366 | 100.0,True,False,False,False,2
+A-366 | 1000.0,True,False,False,False,2
+A-366 | 10000.0,True,False,False,False,2
+ABT-737 | 10.0,True,False,False,False,2
+ABT-737 | 100.0,True,False,False,False,2
+ABT-737 | 1000.0,True,False,False,False,2
+ABT-737 | 10000.0,True,False,False,False,2
+AC480 (BMS-599626) | 10.0,True,False,False,False,2
+AC480 (BMS-599626) | 100.0,True,False,False,False,2
+AC480 (BMS-599626) | 1000.0,True,False,False,False,2
+AG-14361 | 10.0,True,False,False,False,2
+AG-14361 | 100.0,True,False,False,False,2
+AG-14361 | 1000.0,True,False,False,False,2
+AG-14361 | 10000.0,True,False,False,False,2
+AG-490 (Tyrphostin B42) | 10.0,True,False,True,False,2
+AG-490 (Tyrphostin B42) | 100.0,True,False,False,False,2
+AG-490 (Tyrphostin B42) | 1000.0,True,False,False,True,2
+AG-490 (Tyrphostin B42) | 10000.0,True,False,False,False,2
+AICAR (Acadesine) | 10.0,True,False,False,False,2
+AICAR (Acadesine) | 100.0,True,False,False,False,2
+AICAR (Acadesine) | 1000.0,True,False,False,False,2
+AICAR (Acadesine) | 10000.0,True,False,False,False,2
+AMG-900 | 10.0,True,True,True,True,2
+AMG-900 | 100.0,True,False,False,False,2
+AMG-900 | 1000.0,True,True,True,True,2
+AMG-900 | 10000.0,True,True,False,True,2
+AR-42 | 10.0,True,False,False,False,2
+AT9283 | 10.0,True,True,True,True,2
+AZ 960 | 10.0,True,False,False,False,2
+AZ 960 | 100.0,True,False,True,True,2
+AZD1480 | 10.0,True,False,False,False,2
+AZD1480 | 100.0,True,False,False,False,2
+AZD1480 | 1000.0,True,False,False,False,2
+Abexinostat (PCI-24781) | 10.0,True,False,False,False,2
+Alendronate sodium trihydrate | 10.0,True,False,False,False,2
+Alendronate sodium trihydrate | 100.0,True,False,False,False,2
+Alendronate sodium trihydrate | 1000.0,True,False,False,False,2
+Alendronate sodium trihydrate | 10000.0,True,False,False,False,2
+Alisertib (MLN8237) | 1000.0,True,False,False,False,2
+Altretamine | 10.0,True,False,False,False,2
+Altretamine | 100.0,True,False,False,False,2
+Altretamine | 1000.0,True,False,False,False,2
+Altretamine | 10000.0,True,False,False,False,2
+Alvespimycin (17-DMAG) HCl | 10.0,True,False,False,False,2
+Aminoglutethimide  | 10.0,True,False,False,False,2
+Aminoglutethimide  | 100.0,True,False,False,False,2
+Aminoglutethimide  | 1000.0,True,False,False,False,2
+Aminoglutethimide  | 10000.0,True,False,False,False,2
+Amisulpride | 10.0,True,False,False,False,2
+Amisulpride | 100.0,True,False,False,False,2
+Amisulpride | 1000.0,True,False,False,False,2
+Amisulpride | 10000.0,True,False,False,False,2
+Anacardic Acid | 10.0,True,False,False,False,2
+Anacardic Acid | 100.0,True,False,False,False,2
+Anacardic Acid | 1000.0,True,False,False,False,2
+Anacardic Acid | 10000.0,True,False,False,False,2
+Andarine | 10.0,True,False,False,False,2
+Andarine | 100.0,True,False,False,False,2
+Andarine | 1000.0,True,False,False,False,2
+Andarine | 10000.0,True,False,False,False,2
+Aurora A Inhibitor I | 10.0,True,False,False,False,2
+Aurora A Inhibitor I | 100.0,True,False,False,False,2
+Aurora A Inhibitor I | 1000.0,True,False,False,False,2
+Avagacestat (BMS-708163) | 10.0,True,False,False,False,2
+Avagacestat (BMS-708163) | 100.0,True,False,False,False,2
+Avagacestat (BMS-708163) | 1000.0,True,False,False,False,2
+Avagacestat (BMS-708163) | 10000.0,True,False,False,False,2
+Azacitidine  | 10.0,True,False,False,False,2
+Azacitidine  | 100.0,True,False,False,False,2
+Azacitidine  | 10000.0,True,False,True,False,2
+BMS-265246 | 10.0,True,False,False,False,2
+BMS-265246 | 100.0,True,False,False,False,2
+BMS-265246 | 1000.0,True,False,False,False,2
+BMS-265246 | 10000.0,True,True,True,True,2
+BMS-536924 | 10.0,True,False,False,False,2
+BMS-536924 | 100.0,True,False,False,False,2
+BMS-536924 | 1000.0,True,False,False,False,2
+BMS-536924 | 10000.0,True,False,False,False,2
+BMS-754807 | 10.0,True,False,False,False,2
+BMS-754807 | 100.0,True,False,False,False,2
+BMS-754807 | 1000.0,True,False,False,False,2
+BMS-754807 | 10000.0,True,False,True,False,2
+BMS-911543 | 10.0,True,False,False,False,2
+BMS-911543 | 100.0,True,False,False,False,2
+BMS-911543 | 1000.0,True,False,False,False,2
+BMS-911543 | 10000.0,True,False,False,False,2
+BRD4770 | 10.0,True,False,False,False,2
+BRD4770 | 100.0,True,False,False,False,2
+BRD4770 | 1000.0,True,False,False,False,2
+BRD4770 | 10000.0,True,False,False,False,2
+Barasertib (AZD1152-HQPA) | 10.0,True,True,True,True,2
+"Baricitinib (LY3009104, INCB028050) | 10.0",True,False,False,False,2
+"Baricitinib (LY3009104, INCB028050) | 100.0",True,False,False,False,2
+"Baricitinib (LY3009104, INCB028050) | 1000.0",True,False,False,False,2
+"Baricitinib (LY3009104, INCB028050) | 10000.0",True,False,False,False,2
+Belinostat (PXD101) | 10.0,True,False,False,False,2
+Belinostat (PXD101) | 100.0,True,True,True,True,2
+Belinostat (PXD101) | 1000.0,True,False,False,False,2
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate) | 10.0,True,False,False,False,2
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate) | 100.0,True,False,False,False,2
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate) | 1000.0,True,False,False,False,2
+Bosutinib (SKI-606) | 10.0,True,False,False,False,2
+Busulfan  | 10.0,True,True,True,True,2
+Busulfan  | 100.0,True,False,False,True,2
+Busulfan  | 1000.0,True,False,True,False,2
+Busulfan  | 10000.0,True,False,False,False,2
+CEP-33779 | 10.0,True,False,False,False,2
+CEP-33779 | 100.0,True,False,False,False,2
+CEP-33779 | 1000.0,True,False,False,False,2
+CEP-33779 | 10000.0,True,False,False,False,2
+CUDC-101 | 10.0,True,False,False,False,2
+CUDC-101 | 100.0,True,False,False,False,2
+CYC116 | 10.0,True,False,False,False,2
+CYC116 | 100.0,True,False,False,False,2
+CYC116 | 1000.0,True,False,False,False,2
+Capecitabine  | 10.0,True,False,False,False,2
+Capecitabine  | 100.0,True,False,False,False,2
+Capecitabine  | 1000.0,True,False,False,False,2
+Capecitabine  | 10000.0,True,False,False,False,2
+Carmofur | 10.0,True,False,False,False,2
+Carmofur | 100.0,True,False,False,False,2
+Carmofur | 1000.0,True,False,False,False,2
+Carmofur | 10000.0,True,False,True,True,2
+Cediranib (AZD2171) | 10.0,True,True,True,True,2
+Cediranib (AZD2171) | 100.0,True,True,True,True,2
+Cediranib (AZD2171) | 1000.0,True,False,False,False,2
+Celecoxib | 10.0,True,False,False,False,2
+Celecoxib | 100.0,True,False,False,False,2
+Celecoxib | 1000.0,True,False,False,False,2
+Celecoxib | 10000.0,True,False,False,False,2
+"Cerdulatinib (PRT062070, PRT2070) | 10.0",True,False,False,False,2
+"Cerdulatinib (PRT062070, PRT2070) | 100.0",True,False,False,False,2
+"Cerdulatinib (PRT062070, PRT2070) | 1000.0",True,False,False,False,2
+"Cerdulatinib (PRT062070, PRT2070) | 10000.0",True,False,True,False,2
+Cimetidine  | 10.0,True,False,False,False,2
+Cimetidine  | 100.0,True,False,False,False,2
+Cimetidine  | 1000.0,True,False,False,False,2
+Cimetidine  | 10000.0,True,False,False,False,2
+Clevudine  | 10.0,True,False,False,False,2
+Clevudine  | 100.0,True,False,False,False,2
+Clevudine  | 1000.0,True,False,False,False,2
+Clevudine  | 10000.0,True,False,False,False,2
+Costunolide | 10.0,True,False,False,False,2
+Costunolide | 100.0,True,False,True,True,2
+Costunolide | 1000.0,True,False,False,False,2
+Costunolide | 10000.0,True,False,False,False,2
+Crizotinib (PF-02341066) | 10.0,True,False,False,False,2
+Crizotinib (PF-02341066) | 100.0,True,False,False,False,2
+Curcumin | 10.0,True,False,False,False,2
+Curcumin | 100.0,True,False,False,False,2
+Curcumin | 1000.0,True,False,False,False,2
+Curcumin | 10000.0,True,False,False,False,2
+Cyclocytidine HCl | 10.0,True,True,True,True,2
+Cyclocytidine HCl | 100.0,True,False,True,False,2
+Cyclocytidine HCl | 1000.0,True,False,False,True,2
+Cyclocytidine HCl | 10000.0,True,False,False,False,2
+Daphnetin | 10.0,True,False,False,False,2
+Daphnetin | 100.0,True,False,False,False,2
+Daphnetin | 1000.0,True,False,False,False,2
+Daphnetin | 10000.0,True,False,False,False,2
+Decitabine | 10.0,True,False,True,False,2
+Decitabine | 100.0,True,False,False,False,2
+Decitabine | 1000.0,True,True,True,True,2
+Decitabine | 10000.0,True,False,False,False,2
+Disulfiram  | 10.0,True,False,False,False,2
+Disulfiram  | 100.0,True,False,False,False,2
+Disulfiram  | 1000.0,True,False,False,False,2
+Disulfiram  | 10000.0,True,False,False,False,2
+Divalproex Sodium | 10.0,True,False,False,False,2
+Divalproex Sodium | 100.0,True,False,False,False,2
+Divalproex Sodium | 1000.0,True,False,False,False,2
+Divalproex Sodium | 10000.0,True,False,False,False,2
+Droxinostat | 10.0,True,False,False,False,2
+Droxinostat | 100.0,True,False,False,False,2
+Droxinostat | 1000.0,True,False,False,False,2
+Droxinostat | 10000.0,True,False,False,False,2
+EED226 | 10.0,True,False,False,False,2
+EED226 | 100.0,True,False,False,False,2
+EED226 | 1000.0,True,False,False,False,2
+EED226 | 10000.0,True,False,False,False,2
+ENMD-2076 | 10.0,True,False,False,False,2
+ENMD-2076 | 100.0,True,False,False,False,2
+ENMD-2076 L-(+)-Tartaric acid  | 10.0,True,False,True,False,2
+ENMD-2076 L-(+)-Tartaric acid  | 100.0,True,False,False,False,2
+Ellagic acid | 10.0,True,False,False,False,2
+Ellagic acid | 100.0,True,False,True,False,2
+Ellagic acid | 1000.0,True,False,False,False,2
+Ellagic acid | 10000.0,True,False,False,False,2
+Entacapone | 10.0,True,False,False,False,2
+Entacapone | 100.0,True,False,False,False,2
+Entacapone | 1000.0,True,False,False,False,2
+Entacapone | 10000.0,True,False,False,False,2
+Entinostat (MS-275) | 10.0,True,False,False,False,2
+Entinostat (MS-275) | 100.0,True,False,False,False,2
+Entinostat (MS-275) | 1000.0,True,False,False,False,2
+Enzastaurin (LY317615) | 10.0,True,False,False,False,2
+Enzastaurin (LY317615) | 100.0,True,False,False,False,2
+Enzastaurin (LY317615) | 1000.0,True,False,False,False,2
+FLLL32 | 10.0,True,False,False,False,2
+FLLL32 | 100.0,True,False,False,False,2
+FLLL32 | 1000.0,True,False,False,False,2
+Fasudil (HA-1077) HCl | 10.0,True,False,False,False,2
+Fasudil (HA-1077) HCl | 100.0,True,False,False,False,2
+Fasudil (HA-1077) HCl | 1000.0,True,False,False,False,2
+Fasudil (HA-1077) HCl | 10000.0,True,False,False,False,2
+"Fedratinib (SAR302503, TG101348) | 10.0",True,False,False,False,2
+"Fedratinib (SAR302503, TG101348) | 1000.0",True,False,False,False,2
+Filgotinib (GLPG0634) | 10.0,True,False,False,False,2
+Filgotinib (GLPG0634) | 100.0,True,False,False,False,2
+Filgotinib (GLPG0634) | 1000.0,True,False,False,False,2
+Filgotinib (GLPG0634) | 10000.0,True,False,False,False,2
+Flavopiridol HCl | 10.0,True,False,True,True,2
+"Fluorouracil (5-Fluoracil, 5-FU) | 10.0",True,False,False,False,2
+"Fluorouracil (5-Fluoracil, 5-FU) | 100.0",True,False,False,False,2
+"Fluorouracil (5-Fluoracil, 5-FU) | 1000.0",True,False,False,False,2
+"Fluorouracil (5-Fluoracil, 5-FU) | 10000.0",True,False,False,False,2
+Fulvestrant | 10.0,True,False,False,False,2
+Fulvestrant | 100.0,True,False,False,False,2
+Fulvestrant | 1000.0,True,False,False,False,2
+Fulvestrant | 10000.0,True,False,False,False,2
+G007-LK | 10.0,True,False,False,False,2
+G007-LK | 100.0,True,False,False,False,2
+G007-LK | 1000.0,True,False,False,False,2
+G007-LK | 10000.0,True,False,False,False,2
+GSK J1 | 10.0,True,False,False,False,2
+GSK J1 | 100.0,True,False,False,False,2
+GSK J1 | 1000.0,True,False,False,False,2
+GSK J1 | 10000.0,True,False,False,False,2
+GSK-LSD1 2HCl | 10.0,True,False,False,False,2
+GSK-LSD1 2HCl | 100.0,True,False,False,False,2
+GSK-LSD1 2HCl | 1000.0,True,False,False,False,2
+GSK-LSD1 2HCl | 10000.0,True,False,False,False,2
+GSK1070916 | 10.0,True,True,True,True,2
+Gandotinib (LY2784544) | 10.0,True,False,False,False,2
+Gandotinib (LY2784544) | 100.0,True,False,False,False,2
+Gandotinib (LY2784544) | 1000.0,True,False,False,False,2
+Gandotinib (LY2784544) | 10000.0,True,False,False,True,2
+Givinostat (ITF2357) | 10.0,True,False,False,False,2
+Givinostat (ITF2357) | 100.0,True,False,False,False,2
+Glesatinib?(MGCD265) | 10.0,True,False,False,False,2
+Glesatinib?(MGCD265) | 100.0,True,False,False,False,2
+Glesatinib?(MGCD265) | 1000.0,True,False,False,False,2
+Hesperadin | 10.0,True,False,False,False,2
+Hesperadin | 1000.0,True,True,True,True,2
+INO-1001 (3-Aminobenzamide) | 10.0,True,False,True,False,2
+INO-1001 (3-Aminobenzamide) | 100.0,True,False,False,False,2
+INO-1001 (3-Aminobenzamide) | 1000.0,True,False,False,False,2
+INO-1001 (3-Aminobenzamide) | 10000.0,True,False,False,False,2
+IOX2 | 10.0,True,False,False,False,2
+IOX2 | 100.0,True,False,False,True,2
+IOX2 | 1000.0,True,False,False,False,2
+IOX2 | 10000.0,True,False,False,False,2
+ITSA-1 (ITSA1) | 10.0,True,False,False,False,2
+ITSA-1 (ITSA1) | 100.0,True,False,False,False,2
+ITSA-1 (ITSA1) | 1000.0,True,False,False,False,2
+ITSA-1 (ITSA1) | 10000.0,True,False,False,False,2
+Iniparib (BSI-201) | 10.0,True,False,False,False,2
+Iniparib (BSI-201) | 100.0,True,True,False,False,2
+Iniparib (BSI-201) | 1000.0,True,False,False,False,2
+Iniparib (BSI-201) | 10000.0,True,False,False,False,2
+Ivosidenib (AG-120) | 10.0,True,False,False,False,2
+Ivosidenib (AG-120) | 100.0,True,False,False,False,2
+Ivosidenib (AG-120) | 1000.0,True,False,False,False,2
+Ivosidenib (AG-120) | 10000.0,True,False,False,False,2
+JNJ-26854165 (Serdemetan) | 10.0,True,False,False,False,2
+JNJ-26854165 (Serdemetan) | 100.0,True,False,False,False,2
+JNJ-26854165 (Serdemetan) | 1000.0,True,False,False,False,2
+JNJ-26854165 (Serdemetan) | 10000.0,True,False,True,False,2
+JNJ-7706621 | 10.0,True,False,False,False,2
+JNJ-7706621 | 100.0,True,False,False,False,2
+JNJ-7706621 | 1000.0,True,False,False,False,2
+KW-2449 | 10.0,True,False,False,False,2
+KW-2449 | 100.0,True,False,False,False,2
+KW-2449 | 1000.0,True,False,False,False,2
+Ki16425 | 10.0,True,False,True,True,2
+Ki16425 | 100.0,True,False,False,False,2
+Ki16425 | 1000.0,True,False,False,False,2
+Ki16425 | 10000.0,True,False,False,False,2
+Ki8751 | 10.0,True,False,False,False,2
+Ki8751 | 100.0,True,False,False,False,2
+Ki8751 | 1000.0,True,False,False,False,2
+Lapatinib (GW-572016) Ditosylate | 10.0,True,False,False,False,2
+Lapatinib (GW-572016) Ditosylate | 100.0,True,False,False,False,2
+Lapatinib (GW-572016) Ditosylate | 1000.0,True,False,False,False,2
+Lapatinib (GW-572016) Ditosylate | 10000.0,True,False,False,False,2
+Lenalidomide (CC-5013) | 10.0,True,False,False,False,2
+Lenalidomide (CC-5013) | 100.0,True,False,False,False,2
+Lenalidomide (CC-5013) | 1000.0,True,False,False,False,2
+Lenalidomide (CC-5013) | 10000.0,True,False,False,False,2
+Linifanib (ABT-869) | 10.0,True,False,False,False,2
+Linifanib (ABT-869) | 100.0,True,False,False,False,2
+Linifanib (ABT-869) | 1000.0,True,False,False,False,2
+Linifanib (ABT-869) | 10000.0,True,False,False,False,2
+Lomustine  | 10.0,True,False,False,False,2
+Lomustine  | 100.0,True,False,False,False,2
+Lomustine  | 1000.0,True,False,False,False,2
+Lomustine  | 10000.0,True,False,False,False,2
+"Luminespib (AUY-922, NVP-AUY922) | 10.0",True,False,False,False,2
+M344 | 10.0,True,False,False,False,2
+M344 | 100.0,True,False,False,False,2
+MC1568 | 10.0,True,False,False,False,2
+MC1568 | 100.0,True,False,False,False,2
+MC1568 | 1000.0,True,False,False,False,2
+MC1568 | 10000.0,True,False,False,False,2
+MK-0752 | 10.0,True,False,False,False,2
+MK-0752 | 100.0,True,False,False,False,2
+MK-0752 | 1000.0,True,False,False,False,2
+MK-0752 | 10000.0,True,False,False,False,2
+MK-5108 (VX-689) | 10.0,True,False,False,False,2
+MK-5108 (VX-689) | 100.0,True,False,False,False,2
+MK-5108 (VX-689) | 1000.0,True,False,False,False,2
+MLN8054 | 10000.0,True,False,True,False,2
+Maraviroc | 10.0,True,False,False,False,2
+Maraviroc | 100.0,True,False,False,False,2
+Maraviroc | 1000.0,True,False,False,False,2
+Maraviroc | 10000.0,True,False,False,False,2
+Meprednisone | 10.0,True,False,True,True,2
+Meprednisone | 100.0,True,False,True,False,2
+Meprednisone | 1000.0,True,False,False,False,2
+Meprednisone | 10000.0,True,False,False,False,2
+Mercaptopurine (6-MP) | 10.0,True,False,False,False,2
+Mercaptopurine (6-MP) | 100.0,True,False,False,False,2
+Mercaptopurine (6-MP) | 1000.0,True,False,False,False,2
+Mesna  | 10.0,True,False,False,False,2
+Mesna  | 100.0,True,False,False,False,2
+Mesna  | 1000.0,True,False,False,False,2
+Mesna  | 10000.0,True,False,False,False,2
+Mocetinostat (MGCD0103) | 10.0,True,False,False,False,2
+Mocetinostat (MGCD0103) | 100.0,True,False,False,False,2
+Momelotinib (CYT387) | 10.0,True,False,True,False,2
+Momelotinib (CYT387) | 100.0,True,False,False,False,2
+Momelotinib (CYT387) | 1000.0,True,False,False,False,2
+Motesanib Diphosphate (AMG-706) | 10.0,True,False,False,False,2
+Motesanib Diphosphate (AMG-706) | 100.0,True,False,False,False,2
+Motesanib Diphosphate (AMG-706) | 1000.0,True,False,False,False,2
+Motesanib Diphosphate (AMG-706) | 10000.0,True,False,False,False,2
+NVP-BSK805 2HCl | 10.0,True,False,False,False,2
+NVP-BSK805 2HCl | 100.0,True,False,False,False,2
+NVP-BSK805 2HCl | 1000.0,True,False,False,False,2
+Navitoclax (ABT-263) | 10.0,True,False,False,False,2
+Navitoclax (ABT-263) | 100.0,True,False,False,False,2
+Navitoclax (ABT-263) | 1000.0,True,False,False,False,2
+Nilotinib (AMN-107) | 10.0,True,True,True,True,2
+Nintedanib (BIBF 1120) | 10.0,True,False,False,False,2
+Nintedanib (BIBF 1120) | 100.0,True,False,False,False,2
+Obatoclax Mesylate (GX15-070) | 10.0,True,False,False,False,2
+Obatoclax Mesylate (GX15-070) | 100.0,True,False,False,False,2
+Obatoclax Mesylate (GX15-070) | 1000.0,True,True,False,False,2
+Ofloxacin | 10.0,True,False,False,False,2
+Ofloxacin | 100.0,True,False,False,False,2
+Ofloxacin | 1000.0,True,False,False,False,2
+Ofloxacin | 10000.0,True,False,False,False,2
+PCI-34051 | 10.0,True,False,False,False,2
+PCI-34051 | 100.0,True,False,False,False,2
+PCI-34051 | 1000.0,True,False,False,False,2
+PD173074 | 10.0,True,False,False,False,2
+PD173074 | 100.0,True,False,False,False,2
+PD173074 | 1000.0,True,False,False,False,2
+PD173074 | 10000.0,True,True,True,True,2
+PD98059 | 10.0,True,False,False,False,2
+PD98059 | 100.0,True,False,False,False,2
+PD98059 | 1000.0,True,False,False,False,2
+PD98059 | 10000.0,True,False,False,False,2
+PF-3845 | 10.0,True,False,False,False,2
+PF-3845 | 100.0,True,False,False,False,2
+PF-3845 | 1000.0,True,False,False,False,2
+PF-3845 | 10000.0,True,False,False,False,2
+PF-573228 | 100.0,True,False,False,False,2
+PF-573228 | 1000.0,True,False,False,False,2
+PF-573228 | 10000.0,True,True,True,True,2
+PFI-1 (PF-6405761) | 10.0,True,False,False,False,2
+PFI-1 (PF-6405761) | 100.0,True,False,False,False,2
+PFI-1 (PF-6405761) | 1000.0,True,False,False,False,2
+PHA-680632 | 10.0,True,False,False,False,2
+PHA-680632 | 100.0,True,False,False,False,2
+PJ34 | 10.0,True,False,False,False,2
+PJ34 | 100.0,True,False,False,False,2
+PJ34 | 1000.0,True,False,True,False,2
+PJ34 | 10000.0,True,False,False,False,2
+Pelitinib (EKB-569) | 10.0,True,False,False,False,2
+Pelitinib (EKB-569) | 100.0,True,False,False,False,2
+Pelitinib (EKB-569) | 1000.0,True,False,False,False,2
+Pirarubicin | 10.0,True,False,False,False,2
+Pirarubicin | 100.0,True,False,False,False,2
+Pirarubicin | 1000.0,True,True,True,True,2
+Pracinostat (SB939) | 10.0,True,False,False,False,2
+Pracinostat (SB939) | 100.0,True,False,False,False,2
+Prednisone  | 10.0,True,False,False,False,2
+Prednisone  | 100.0,True,False,False,False,2
+Prednisone  | 1000.0,True,False,False,False,2
+Prednisone  | 10000.0,True,False,False,False,2
+Quercetin | 10.0,True,False,False,False,2
+Quercetin | 100.0,True,False,False,False,2
+Quercetin | 1000.0,True,False,False,False,2
+Quercetin | 10000.0,True,False,False,False,2
+RG108 | 10.0,True,False,False,False,2
+RG108 | 100.0,True,False,False,False,2
+RG108 | 1000.0,True,False,False,False,2
+RG108 | 10000.0,True,False,False,False,2
+Raltitrexed | 1000.0,True,False,True,True,2
+Raltitrexed | 10000.0,True,False,False,False,2
+Ramelteon | 10.0,True,False,False,False,2
+Ramelteon | 100.0,True,False,False,False,2
+Ramelteon | 1000.0,True,False,False,False,2
+Ramelteon | 10000.0,True,False,False,False,2
+Regorafenib (BAY 73-4506) | 10.0,True,False,False,False,2
+Regorafenib (BAY 73-4506) | 100.0,True,False,False,False,2
+Regorafenib (BAY 73-4506) | 1000.0,True,False,False,False,2
+Resminostat | 10.0,True,False,False,False,2
+Resminostat | 100.0,True,False,False,False,2
+Resminostat | 1000.0,True,False,False,False,2
+Resveratrol | 10.0,True,False,False,False,2
+Resveratrol | 100.0,True,False,False,False,2
+Resveratrol | 1000.0,True,False,False,False,2
+Resveratrol | 10000.0,True,False,False,False,2
+Rigosertib (ON-01910) | 10.0,True,False,False,False,2
+"Roscovitine (Seliciclib,CYC202) | 10.0",True,False,False,False,2
+"Roscovitine (Seliciclib,CYC202) | 100.0",True,False,False,False,2
+"Roscovitine (Seliciclib,CYC202) | 1000.0",True,False,False,False,2
+"Roscovitine (Seliciclib,CYC202) | 10000.0",True,False,False,False,2
+Roxadustat (FG-4592) | 10.0,True,False,False,False,2
+Roxadustat (FG-4592) | 1000.0,True,False,False,False,2
+Roxadustat (FG-4592) | 10000.0,True,False,False,False,2
+"Rucaparib (AG-014699,PF-01367338) phosphate | 10.0",True,False,False,False,2
+"Rucaparib (AG-014699,PF-01367338) phosphate | 100.0",True,False,False,False,2
+"Rucaparib (AG-014699,PF-01367338) phosphate | 1000.0",True,False,False,False,2
+"Rucaparib (AG-014699,PF-01367338) phosphate | 10000.0",True,False,False,False,2
+Ruxolitinib (INCB018424) | 10.0,True,False,False,False,2
+Ruxolitinib (INCB018424) | 100.0,True,False,False,False,2
+Ruxolitinib (INCB018424) | 1000.0,True,False,False,False,2
+Ruxolitinib (INCB018424) | 10000.0,True,False,False,False,2
+S-Ruxolitinib (INCB018424) | 10.0,True,False,False,True,2
+S-Ruxolitinib (INCB018424) | 100.0,True,False,False,False,2
+S-Ruxolitinib (INCB018424) | 1000.0,True,False,False,False,2
+S-Ruxolitinib (INCB018424) | 10000.0,True,False,False,False,2
+S3I-201 | 10.0,True,False,False,False,2
+S3I-201 | 100.0,True,False,False,False,2
+S3I-201 | 1000.0,True,False,False,False,2
+S3I-201 | 10000.0,True,False,False,False,2
+SB431542 | 10.0,True,False,False,False,2
+SB431542 | 100.0,True,False,False,False,2
+SB431542 | 1000.0,True,False,False,False,2
+SB431542 | 10000.0,True,False,False,False,2
+SGI-1776 free base | 10.0,True,False,False,False,2
+SGI-1776 free base | 100.0,True,False,False,False,2
+SGI-1776 free base | 1000.0,True,False,False,False,2
+SL-327 | 10.0,True,False,False,False,2
+SL-327 | 100.0,True,False,False,False,2
+SL-327 | 1000.0,True,False,False,False,2
+SL-327 | 10000.0,True,False,False,False,2
+SNS-314 | 1000.0,True,False,False,False,2
+SRT1720 HCl | 10.0,True,False,False,False,2
+SRT1720 HCl | 100.0,True,False,False,False,2
+SRT1720 HCl | 1000.0,True,False,False,False,2
+SRT2104 (GSK2245840) | 10.0,True,False,False,False,2
+SRT2104 (GSK2245840) | 100.0,True,False,False,False,2
+SRT2104 (GSK2245840) | 1000.0,True,False,False,False,2
+SRT2104 (GSK2245840) | 10000.0,True,False,True,False,2
+SRT3025 HCl | 10.0,True,False,False,False,2
+SRT3025 HCl | 100.0,True,False,False,False,2
+SRT3025 HCl | 1000.0,True,False,False,False,2
+SRT3025 HCl | 10000.0,True,False,False,False,2
+Selisistat (EX 527) | 10.0,True,False,False,False,2
+Selisistat (EX 527) | 100.0,True,False,False,False,2
+Selisistat (EX 527) | 1000.0,True,False,False,False,2
+Selisistat (EX 527) | 10000.0,True,False,False,False,2
+Sirtinol | 10.0,True,False,False,False,2
+Sirtinol | 100.0,True,False,False,False,2
+Sirtinol | 1000.0,True,False,False,False,2
+Sirtinol | 10000.0,True,False,False,False,2
+Sodium Phenylbutyrate | 10.0,True,False,False,False,2
+Sodium Phenylbutyrate | 100.0,True,False,False,False,2
+Sodium Phenylbutyrate | 1000.0,True,False,False,False,2
+Sodium Phenylbutyrate | 10000.0,True,False,False,False,2
+Sorafenib Tosylate | 10.0,True,False,False,False,2
+Sorafenib Tosylate | 100.0,True,False,False,False,2
+Sorafenib Tosylate | 1000.0,True,False,False,False,2
+Streptozotocin (STZ) | 10.0,True,False,False,False,2
+Streptozotocin (STZ) | 100.0,True,False,False,False,2
+Streptozotocin (STZ) | 1000.0,True,False,False,False,2
+Streptozotocin (STZ) | 10000.0,True,False,False,False,2
+TAK-901 | 10.0,True,False,False,False,2
+TAK-901 | 100.0,True,True,False,True,2
+TG101209 | 10.0,True,True,False,False,2
+TG101209 | 100.0,True,False,False,False,2
+TGX-221 | 10.0,True,False,False,False,2
+TGX-221 | 100.0,True,False,False,False,2
+TGX-221 | 1000.0,True,False,False,False,2
+TGX-221 | 10000.0,True,False,False,False,2
+TMP195 | 10.0,True,False,False,False,2
+TMP195 | 100.0,True,False,False,False,2
+TMP195 | 1000.0,True,False,False,False,2
+TMP195 | 10000.0,True,False,False,False,2
+Tacedinaline (CI994) | 10.0,True,False,False,False,2
+Tacedinaline (CI994) | 100.0,True,False,False,False,2
+Tacedinaline (CI994) | 1000.0,True,False,False,False,2
+Tanespimycin (17-AAG) | 10.0,True,False,False,False,2
+Tazemetostat (EPZ-6438) | 10.0,True,False,False,False,2
+Tazemetostat (EPZ-6438) | 100.0,True,False,False,False,2
+Tazemetostat (EPZ-6438) | 1000.0,True,False,False,False,2
+Tazemetostat (EPZ-6438) | 10000.0,True,False,False,False,2
+"Temsirolimus (CCI-779, NSC 683864) | 10.0",True,True,False,False,2
+"Temsirolimus (CCI-779, NSC 683864) | 100.0",True,False,False,False,2
+"Temsirolimus (CCI-779, NSC 683864) | 1000.0",True,False,False,False,2
+Thalidomide | 10.0,True,False,False,False,2
+Thalidomide | 100.0,True,True,False,False,2
+Thalidomide | 1000.0,True,False,False,False,2
+Thalidomide | 10000.0,True,False,False,False,2
+Thiotepa | 10.0,True,False,False,False,2
+Thiotepa | 100.0,True,False,False,False,2
+Thiotepa | 1000.0,True,True,True,True,2
+Thiotepa | 10000.0,True,False,True,True,2
+Tie2 kinase inhibitor | 10.0,True,False,False,False,2
+Tie2 kinase inhibitor | 100.0,True,False,False,False,2
+Tie2 kinase inhibitor | 1000.0,True,False,False,False,2
+Tie2 kinase inhibitor | 10000.0,True,False,False,False,2
+Tofacitinib (CP-690550) Citrate | 10.0,True,False,False,False,2
+Tofacitinib (CP-690550) Citrate | 100.0,True,False,False,False,2
+Tofacitinib (CP-690550) Citrate | 1000.0,True,False,False,False,2
+Tofacitinib (CP-690550) Citrate | 10000.0,True,False,False,False,2
+Toremifene Citrate | 10.0,True,False,False,True,2
+Toremifene Citrate | 100.0,True,True,True,True,2
+Toremifene Citrate | 1000.0,True,True,True,True,2
+"Tozasertib (VX-680, MK-0457) | 10.0",True,False,False,False,2
+Tranylcypromine (2-PCPA) HCl | 10.0,True,False,False,False,2
+Tranylcypromine (2-PCPA) HCl | 100.0,True,False,False,False,2
+Tranylcypromine (2-PCPA) HCl | 1000.0,True,False,False,False,2
+Tranylcypromine (2-PCPA) HCl | 10000.0,True,False,False,False,2
+Triamcinolone Acetonide | 10.0,True,False,True,True,2
+Triamcinolone Acetonide | 100.0,True,False,False,False,2
+Triamcinolone Acetonide | 1000.0,True,False,False,False,2
+Triamcinolone Acetonide | 10000.0,True,False,False,False,2
+Trichostatin A (TSA) | 10.0,True,False,False,False,2
+Trichostatin A (TSA) | 100.0,True,False,False,False,2
+Trichostatin A (TSA) | 1000.0,True,False,False,False,2
+Tubastatin A HCl | 10.0,True,False,False,False,2
+Tubastatin A HCl | 100.0,True,False,False,False,2
+Tubastatin A HCl | 1000.0,True,False,False,False,2
+Tubastatin A HCl | 10000.0,True,False,False,False,2
+Tucidinostat (Chidamide) | 10.0,True,False,False,False,2
+Tucidinostat (Chidamide) | 100.0,True,False,False,False,2
+Tucidinostat (Chidamide) | 1000.0,True,True,True,True,2
+UNC0379 | 10.0,True,False,False,False,2
+UNC0379 | 100.0,True,False,False,False,2
+UNC0379 | 1000.0,True,False,False,False,2
+UNC0631 | 10.0,True,False,False,False,2
+UNC0631 | 100.0,True,False,False,False,2
+UNC0631 | 1000.0,True,False,False,False,2
+UNC0631 | 10000.0,True,False,False,False,2
+UNC1999 | 10.0,True,False,False,False,2
+UNC1999 | 100.0,True,False,False,False,2
+UNC1999 | 1000.0,True,False,False,False,2
+UNC1999 | 10000.0,True,False,False,False,2
+Valproic acid sodium salt (Sodium valproate) | 10.0,True,False,False,False,2
+Valproic acid sodium salt (Sodium valproate) | 100.0,True,False,False,False,2
+Valproic acid sodium salt (Sodium valproate) | 1000.0,True,False,False,False,2
+Valproic acid sodium salt (Sodium valproate) | 10000.0,True,False,False,False,2
+Vandetanib (ZD6474) | 10.0,True,False,True,False,2
+Vandetanib (ZD6474) | 100.0,True,False,False,False,2
+Vandetanib (ZD6474) | 1000.0,True,False,False,False,2
+Veliparib (ABT-888) | 10.0,True,False,False,False,2
+Veliparib (ABT-888) | 100.0,True,False,False,False,2
+Veliparib (ABT-888) | 1000.0,True,False,False,False,2
+Veliparib (ABT-888) | 10000.0,True,True,True,True,2
+WHI-P154 | 10.0,True,False,False,False,2
+WHI-P154 | 100.0,True,False,False,False,2
+WHI-P154 | 1000.0,True,False,False,False,2
+WHI-P154 | 10000.0,True,False,False,False,2
+WP1066 | 10.0,True,False,False,False,2
+WP1066 | 100.0,True,False,False,False,2
+WP1066 | 1000.0,True,False,False,False,2
+WP1066 | 10000.0,True,False,True,False,2
+XAV-939 | 10.0,True,False,False,False,2
+XAV-939 | 100.0,True,False,False,False,2
+XAV-939 | 1000.0,True,False,False,False,2
+XAV-939 | 10000.0,True,False,False,False,2
+YM155 (Sepantronium Bromide) | 10.0,True,False,False,False,2
+ZM 447439 | 10.0,True,False,False,False,2
+ZM 447439 | 100.0,True,True,False,False,2
+ZM 447439 | 1000.0,True,False,False,False,2
+ZM 447439 | 10000.0,True,False,False,False,2
+Zileuton | 10.0,True,False,False,False,2
+Zileuton | 100.0,True,False,False,False,2
+Zileuton | 1000.0,True,False,False,False,2
+Zileuton | 10000.0,True,False,False,False,2

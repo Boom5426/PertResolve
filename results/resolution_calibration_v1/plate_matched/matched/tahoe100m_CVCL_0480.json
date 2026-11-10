@@ -1,0 +1,39 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "matched",
+  "config": "tahoe100m_CVCL_0480",
+  "plate_column": {
+    "column": "plate",
+    "source": "reconstructed plate"
+  },
+  "n_units": 1075,
+  "n_not_evaluable": 0,
+  "released_fraction_all": 0.6920930232558139,
+  "released_fraction_evaluable": 0.6920930232558139,
+  "matched_fraction": 0.6651162790697674,
+  "matched_wilson95": [
+    0.6363601057213598,
+    0.6926965847659138
+  ],
+  "per_stream": {
+    "1": {
+      "n_not_evaluable": 0,
+      "fraction_on_evaluable": 0.6716279069767442
+    },
+    "2": {
+      "n_not_evaluable": 0,
+      "fraction_on_evaluable": 0.6586046511627907
+    }
+  },
+  "kappa_streams": 0.7870452011854775,
+  "drop": 0.026976744186046453,
+  "drop_ci95": [
+    0.001860465116279128,
+    0.05349999999999994
+  ],
+  "outcome": "inconclusive",
+  "lost_stream1": 127,
+  "gained_stream1": 105,
+  "d_self_bit_identical_to_released": true,
+  "primary": true
+}

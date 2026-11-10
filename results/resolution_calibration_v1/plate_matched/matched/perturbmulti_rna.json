@@ -1,0 +1,39 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "matched",
+  "config": "perturbmulti_rna",
+  "plate_column": {
+    "column": "batch",
+    "source": "obs"
+  },
+  "n_units": 110,
+  "n_not_evaluable": 1,
+  "released_fraction_all": 0.02727272727272727,
+  "released_fraction_evaluable": 0.01834862385321101,
+  "matched_fraction": 0.01834862385321101,
+  "matched_wilson95": [
+    0.005046362367343297,
+    0.06444457564998826
+  ],
+  "per_stream": {
+    "1": {
+      "n_not_evaluable": 1,
+      "fraction_on_evaluable": 0.01834862385321101
+    },
+    "2": {
+      "n_not_evaluable": 1,
+      "fraction_on_evaluable": 0.01834862385321101
+    }
+  },
+  "kappa_streams": 1.0,
+  "drop": 0.0,
+  "drop_ci95": [
+    0.0,
+    0.0
+  ],
+  "outcome": "plate does not materially change detection",
+  "lost_stream1": 0,
+  "gained_stream1": 0,
+  "d_self_bit_identical_to_released": true,
+  "primary": false
+}

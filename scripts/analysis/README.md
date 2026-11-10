@@ -26,6 +26,21 @@ Representative generators include:
 | `fig2_topk.py` and `split_half_topk.py` | top-k recovery summaries |
 | `harness.py` | shared pseudobulk targets, splits and scoring conventions |
 
+Calibration of the broader panel and the candidate-set check (outputs in
+`results/resolution_calibration_v1/` and `results/hard_competitor_crossfit_v1/`):
+
+| Script | Main output or role |
+|---|---|
+| `resolution_cache.py` | per-configuration cache of the released panel inputs, gated unit by unit against the committed `*_units.csv` |
+| `resolution_calibration_core.py` | shared replay of the released sampling and the detection and identification rules (no `--out`) |
+| `resolution_null_calibration.py` | null calibration and cross-seed reproducibility of the detection and identification criteria |
+| `resolution_representation_arm.py` | the same criteria under two other representations of the same cells, including log-normalised profiles |
+| `resolution_plate_matched.py` | detection with reference cells matched to each perturbation's plate or batch |
+| `resolution_plate_centred_id.py` | identification on plate-centred profiles |
+| `build_detection_intervals_table.py` | `results/canonical/resolution_detection_intervals.csv` |
+| `build_identification_k40_table.py` | `results/canonical/resolution_identification_k40.csv` |
+| `hard_competitor_crossfit.py` | nearest-competitor reference with disjoint ranking and scoring cells (Supplementary Table 7) |
+
 ## Running analyses
 
 Analyses that need single-cell matrices read a processed-data workspace that

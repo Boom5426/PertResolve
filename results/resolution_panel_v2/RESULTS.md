@@ -94,7 +94,7 @@ clean; only Adamson is affected.
 | **2** | does the per-perturbation cell cap change the answer | **cap retired**: it moved `p_correct_order` by 25 times the seed spread |
 | **5** | does the candidate-pool cap change the answer | **benign**, see below |
 | **6 / 6b** | are the alternative reductions equivalent | `IncrementalPCA` retired, 329 times slower and it moved the ceiling; sparse randomised SVD equivalent to 3e-08 |
-| **7** | is the RNA versus protein contrast confounded with feature width | **not confounded**, width matching moves detectable by at most 0.0062 |
+| **7** | is the RNA versus protein contrast confounded with feature width | **not confounded**, width matching moves detectable by at most 0.0091 (`perturbmulti_rna`; corrected 2026-11-10 from 0.0062, which was the Frangieh co-culture shift) |
 
 ### Gate 5, the candidate-pool cap at K_compute = 1500
 

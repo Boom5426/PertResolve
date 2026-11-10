@@ -1,0 +1,156 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_CENTRED_ID_v1.md",
+  "arm": "full",
+  "config": "tahoe100m_CVCL_0480",
+  "n_units": 1075,
+  "depth": 50,
+  "eta2_released": 762.5135277581704,
+  "eta2_centred": 763.9643921042452,
+  "reliability_r": 0.01772020080287534,
+  "reliability_flag": false,
+  "native": {
+    "released": 0.0009302325581395349,
+    "C": 0.0009302325581395349,
+    "Cstar": 0.0009302325581395349
+  },
+  "k40": {
+    "released": 0.009674418604651163,
+    "C": 0.018046511627906974,
+    "Cstar": 0.017767441860465118
+  },
+  "k40_per_draw": {
+    "released": [
+      0.004651162790697674,
+      0.01674418604651163,
+      0.005581395348837209,
+      0.011162790697674419,
+      0.010232558139534883,
+      0.012093023255813953,
+      0.014883720930232559,
+      0.004651162790697674,
+      0.0037209302325581397,
+      0.013023255813953489
+    ],
+    "C": [
+      0.008372093023255815,
+      0.011162790697674419,
+      0.009302325581395349,
+      0.021395348837209303,
+      0.029767441860465118,
+      0.023255813953488372,
+      0.029767441860465118,
+      0.017674418604651163,
+      0.004651162790697674,
+      0.025116279069767444
+    ],
+    "Cstar": [
+      0.008372093023255815,
+      0.011162790697674419,
+      0.010232558139534883,
+      0.01953488372093023,
+      0.029767441860465118,
+      0.023255813953488372,
+      0.02883720930232558,
+      0.01674418604651163,
+      0.004651162790697674,
+      0.025116279069767444
+    ]
+  },
+  "gate_G1": {
+    "n_ok": true,
+    "native_ok": true,
+    "draws_ok": true,
+    "native_replayed": 0.0009302325581395349,
+    "native_reference": 0.0009302325581395349,
+    "draws_replayed": [
+      0.004651162790697674,
+      0.01674418604651163,
+      0.005581395348837209,
+      0.011162790697674419,
+      0.010232558139534883,
+      0.012093023255813953,
+      0.014883720930232559,
+      0.004651162790697674,
+      0.0037209302325581397,
+      0.013023255813953489
+    ],
+    "draws_reference": [
+      0.004651162790697674,
+      0.01674418604651163,
+      0.005581395348837209,
+      0.011162790697674419,
+      0.010232558139534883,
+      0.012093023255813953,
+      0.014883720930232559,
+      0.004651162790697674,
+      0.0037209302325581397,
+      0.013023255813953489
+    ],
+    "reference": "results/resolution_panel_v2/v3/matched40_tahoe100m_CVCL_0480.json",
+    "verdict": "PASS"
+  },
+  "plates": {
+    "column": {
+      "column": "plate",
+      "source": "reconstructed plate"
+    },
+    "plates": [
+      "plate10_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate11_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate12_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate13_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate14_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate1_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate2_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate3_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate4_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate5_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate6_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate7_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate8_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab",
+      "plate9_filt_Vevo_Tahoe100M_WServicesFrom_ParseGigalab"
+    ],
+    "n_control": [
+      10425,
+      9226,
+      8260,
+      5461,
+      3427,
+      5425,
+      9005,
+      3570,
+      5985,
+      7678,
+      7535,
+      4680,
+      9887,
+      6534
+    ],
+    "v": [
+      3.6722234195303614,
+      3.0486189700769937,
+      6.402157612559221,
+      5.457742713846151,
+      13.51189282678364,
+      7.040342942271438,
+      9.301947556919341,
+      3.550544767884373,
+      6.186978717147615,
+      4.288369931717474,
+      6.163547108211039,
+      4.398820983667266,
+      4.047203159283001,
+      3.026530127461783
+    ]
+  },
+  "primary": true,
+  "eta2_cache": 762.5135277581704,
+  "seconds": 3.80536150932312,
+  "gate_G2": {
+    "f_released": 0.6920930232558139,
+    "f_C": 0.7265116279069768,
+    "f_M": 0.6651162790697674,
+    "abs_diff": 0.06139534883720932,
+    "verdict": "FAIL"
+  }
+}

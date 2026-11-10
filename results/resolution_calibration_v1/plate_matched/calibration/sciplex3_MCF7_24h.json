@@ -1,0 +1,114 @@
+{
+  "prereg": "docs/PREREG_RESOLUTION_PLATE_MATCHED_v1.md",
+  "arm": "calibration",
+  "config": "sciplex3_MCF7_24h",
+  "plate_column": {
+    "column": "plate",
+    "source": "obs"
+  },
+  "n_pseudo_units": 24,
+  "n_detected": 0,
+  "fpr": 0.0,
+  "wilson95": [
+    0.0,
+    0.13797620467498017
+  ],
+  "plates": [
+    {
+      "plate": "plate17",
+      "n_control": 551,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "plate18",
+      "n_control": 523,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "plate19",
+      "n_control": 360,
+      "n_pseudo": 1,
+      "detected": 0
+    },
+    {
+      "plate": "plate20",
+      "n_control": 470,
+      "n_pseudo": 1,
+      "detected": 0
+    },
+    {
+      "plate": "plate21",
+      "n_control": 340,
+      "n_pseudo": 1,
+      "detected": 0
+    },
+    {
+      "plate": "plate22",
+      "n_control": 368,
+      "n_pseudo": 1,
+      "detected": 0
+    },
+    {
+      "plate": "plate23",
+      "n_control": 285,
+      "n_pseudo": 0,
+      "detected": 0
+    },
+    {
+      "plate": "plate24",
+      "n_control": 441,
+      "n_pseudo": 1,
+      "detected": 0
+    },
+    {
+      "plate": "plate41",
+      "n_control": 521,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "plate42",
+      "n_control": 564,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "plate43",
+      "n_control": 565,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "plate44",
+      "n_control": 689,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "plate45",
+      "n_control": 436,
+      "n_pseudo": 1,
+      "detected": 0
+    },
+    {
+      "plate": "plate46",
+      "n_control": 522,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "plate47",
+      "n_control": 623,
+      "n_pseudo": 2,
+      "detected": 0
+    },
+    {
+      "plate": "plate48",
+      "n_control": 528,
+      "n_pseudo": 2,
+      "detected": 0
+    }
+  ]
+}
