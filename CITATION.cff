@@ -41,21 +41,22 @@ keywords:
   - measurement resolution
   - protein-coding variants
 abstract: >-
-  A virtual-cell model score cannot show whether the experiment reproducibly
-  resolves the scored distinction, such as between variants of one gene.
-  PertResolve scores each prediction against a split-half reference: the same
-  metric applied to disjoint cell halves of one perturbation. Across 470 coding
-  variants of four genes, predictors recovered the gene-shared response but
-  identified alleles near chance. The split-half reference separated
-  measurement from model limits: TP53 and KRAS measurements did not resolve
-  alleles; JAK1 measurements did (discrimination score 0.807 versus 0.448 for
-  the best predictor). In 29 configurations from 14 genetic, chemical and
-  cytokine resources, 0–84% of perturbations were detected (separable from
-  their reference), a fraction not set by cell count alone. In four screens, at
-  most 5.6% were identified against the nearest of 40 candidates on
-  unnormalized counts; after normalization, identification stayed well below
-  detection (36% versus 92%; 32% versus 67%). Detection and identification must
-  be assessed separately.
+  Models predict cellular responses to perturbations, yet poor scores may
+  reflect model limitations or experiments unable to resolve the differences
+  being predicted. We introduce PertResolve, which compares model predictions
+  with split-half references from disjoint cell samples using the same metric
+  and candidate set. Across 470 coding-variant conditions in four genes,
+  predictors recovered gene-shared responses but identified individual alleles
+  near chance in full-pool comparisons. Similar scores concealed distinct
+  limitations: TP53 and KRAS screens did not resolve alleles at the evaluated
+  sampling depths, whereas JAK1 did (discrimination score 0.807 versus 0.448
+  for the best feature-based predictor). Across 31 configurations from 14
+  genetic, chemical and cytokine resources, detection relative to control
+  varied widely. Where identification was assessed, detection exceeded
+  identification among 40 candidates even after normalization (Norman, 92%
+  versus 36%; Replogle, 67% versus 32%). PertResolve distinguishes
+  measurement-limited from model-limited prediction, informing model
+  evaluation and experiment design.
 preferred-citation:
   type: article
   title: >-
