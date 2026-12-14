@@ -5,7 +5,7 @@ small and committed so the Supplementary Note values regenerate from a tracked f
 
 | File | Backs | Script |
 |---|---|---|
-| `rep_grid_summary.csv` | Supplementary Note "Representation robustness": PDS-cosine and Pearson-delta per variant representation, single deterministic pseudobulk draw | `rep_grid.py` |
+| `rep_grid_summary.csv` | Supplementary Note 1, "Alternative molecular representations": PDS-cosine and Pearson-delta per variant representation, single deterministic pseudobulk draw | `rep_grid.py` |
 | `am_summary.csv` | the AlphaMissense rows of the same range (`alphamissense`, `alphamissense+theta`) | `am_analysis.py` |
 | `am_effect_spearman.csv` | AlphaMissense pathogenicity versus measured effect size, per gene | `am_analysis.py` |
 | `residual_decomp_measurement.csv` | gene-shared versus allele-specific decomposition, per gene, with full and residual oracle | `residual_decomp.py` |

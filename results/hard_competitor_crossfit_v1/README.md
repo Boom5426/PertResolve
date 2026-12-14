@@ -2,7 +2,7 @@
 
 Outputs promoted from the compute workspace
 (`<external-data-root>/NUS/VCCompass/hard_competitor_crossfit_v1/out/`). Nothing here is
-recomputed locally. They back Supplementary Table 7 and the cross-fitted values in the
+recomputed locally. They back Supplementary Table 5 and the cross-fitted values in the
 candidate-set paragraph and Methods of the manuscript.
 
 Pre-registration: `docs/PREREG_HARD_COMPETITOR_CROSSFIT_v1.md`. Result document:

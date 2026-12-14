@@ -26,7 +26,7 @@
 
 </div>
 
-**PertResolve** 是一个面向扰动预测的诊断框架。它将 **扰动检测（perturbation detection）**、**扰动鉴别（perturbation identification）** 与 **响应预测（response prediction）** 分开，并将模型性能与来自同一测量、条件匹配的 split-half 可重复性参照进行比较。它指出一个预测任务受限于测量还是受限于模型，从而判断进一步的进展需要更好的实验测量，还是更好的预测模型。
+**PertResolve** 是一个面向扰动预测的诊断框架。它将每个预测与 **split-half reference** 进行比较：即把相同的指标和候选集应用于同一扰动的两个互不重叠的细胞半数样本。它分别报告 **扰动检测（perturbation detection，与 reference 细胞的可分离性）**、**扰动鉴别（perturbation identification，与最近竞争者的可分离性）** 和 **响应预测（response prediction）**，从而指出一个预测任务受限于测量还是受限于模型。
 
 <table align="center">
   <tr>
@@ -45,13 +45,13 @@
 
 ### ✨ 为什么需要 PertResolve？
 
-一个预测模型可能能够恢复同一基因不同变体共享的转录程序，却仍无法识别正确的等位变体。PertResolve 使用 split-half 独立测量参考，将 **测量受限（measurement-limited）** 的比较与 **模型受限（model-limited）** 的比较区分开来，并进一步分析竞争者几何结构、采样深度和 benchmark 规模如何影响模型评价。具体评价场景及适用范围见 [论文](manuscript/PertResolve_manuscript.pdf)。
+一个预测模型可能能够恢复同一基因不同变体共享的转录程序，却仍无法识别正确的等位变体。PertResolve 使用 split-half reference，将 **测量受限（measurement-limited）** 的比较与 **模型受限（model-limited）** 的比较区分开来，并进一步分析竞争者几何结构、采样深度和 benchmark 规模如何影响模型评价。具体评价场景及适用范围见 [论文](manuscript/PertResolve_manuscript.pdf)。
 
 <table>
   <tr>
     <td valign="top" width="33%">
       <b>🔬 测量你的数据集</b><br><br>
-      在解释模型分数之前，先量化 detection、identification 和 split-half reproducibility。<br><br>
+      在解释模型分数之前，先量化 detection、identification 和 split-half reference。<br><br>
       <a href="#measure-your-dataset">测量分辨率诊断 →</a>
     </td>
     <td valign="top" width="33%">
@@ -133,7 +133,7 @@ print(report.summary())
 | :--- | :--- |
 | **🔎 Detection** | 该扰动能否与 reference 区分？ |
 | **🧭 Identification** | 该扰动能否与其最近的竞争者区分？ |
-| **🔁 Split-half reproducibility reference** | 一个不重叠的独立测量能否识别出同一扰动？ |
+| **🔁 Split-half reference** | 将相同指标应用于同一扰动的两个互不重叠的细胞半数样本时，能否识别出该扰动？ |
 | **📐 Local response geometry** | 相对于抽样噪声尺度，每个扰动与其最近竞争者相距多远？ |
 | **📈 Model-ranking resolution** | 该 benchmark 能以多高可靠性恢复诊断性预测器家族之间的排序？ |
 
@@ -220,9 +220,9 @@ print(f"Pearson-δ: {scores['pearson_delta']:.3f}")
 <details>
 <summary><b>解释注意事项与论文特定协议</b></summary>
 
-Detection 和 identification 回答的是不同的比较问题，它们不是必须依次通过的串行 pass/fail gate。Split-half 数值是 **实验内部的经验性可重复性参考**，不是数学意义上的性能上界，也不能替代真正的独立实验。模型排序可靠性同时取决于测量可重复性、模型间性能差异和 benchmark 规模。
+Detection 和 identification 回答的是不同的比较问题，它们不是必须依次通过的串行 pass/fail gate。Split-half reference 是在给定细胞采样深度下对 **实验内部细胞抽样可重复性的经验估计**。它不是数学意义上的性能上界，也不能替代真正的独立实验；对响应去噪或跨条件汇集信息的预测模型可以超过它。模型排序可靠性同时取决于测量可重复性、模型间性能差异和 benchmark 规模。
 
-通用诊断接口并不能一键复现论文中的所有分析。其默认 graded predictors 通过向 shuffled response 插值构造，`smallest_resolved_gap` 使用的是 **mixing-weight 单位（Δα）**。论文中的 controlled-predictor 与 benchmark-size 分析使用各自明确规定的构造；Fig. 6g 中实际实现的 **ΔPDS** 是另一种量。若要复现论文结果，请使用对应的专用分析脚本。
+通用诊断接口并不能一键复现论文中的所有分析。其默认 graded predictors 通过向 shuffled response 插值构造，`smallest_resolved_gap` 使用的是 **mixing-weight 单位（Δα）**。论文中的 controlled-predictor 与 benchmark-size 分析使用各自明确规定的构造；Fig. 6f 中实际实现的 **ΔPDS** 是另一种量。若要复现论文结果，请使用对应的专用分析脚本。
 
 同样，更广泛的 count-space panel 与 depth-ladder 分析采用不同的预处理和纳入规则。比较结果时，应限定在相同的表征、cohort、候选池和采样协议下。[论文 Methods](manuscript/PertResolve_manuscript.pdf) 与 [分析脚本索引](scripts/analysis/README.md) 提供了完整定义。
 
@@ -296,7 +296,7 @@ pytest
 export PERTRESOLVE_DATA=/absolute/path/to/processed-pertresolve-workspace
 export PERTRESOLVE_ATLAS_DIR=/absolute/path/to/perturbation-atlases
 
-# Split-half reproducibility reference
+# Split-half reference
 python scripts/analysis/oracle_ceiling.py \
   --base "$PERTRESOLVE_DATA" --out /tmp/pertresolve-reference
 

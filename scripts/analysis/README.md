@@ -39,7 +39,7 @@ Calibration of the broader panel and the candidate-set check (outputs in
 | `resolution_plate_centred_id.py` | identification on plate-centred profiles |
 | `build_detection_intervals_table.py` | `results/canonical/resolution_detection_intervals.csv` |
 | `build_identification_k40_table.py` | `results/canonical/resolution_identification_k40.csv` |
-| `hard_competitor_crossfit.py` | nearest-competitor reference with disjoint ranking and scoring cells (Supplementary Table 7) |
+| `hard_competitor_crossfit.py` | nearest-competitor reference with disjoint ranking and scoring cells (Supplementary Table 5) |
 
 ## Running analyses
 

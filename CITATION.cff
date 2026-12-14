@@ -41,23 +41,21 @@ keywords:
   - measurement resolution
   - protein-coding variants
 abstract: >-
-  Virtual-cell models are increasingly evaluated at finer biological resolution,
-  yet benchmarks rarely test whether measurements reproducibly resolve the scored
-  distinctions. We introduce PertResolve, a diagnostic framework that separates
-  perturbation detection, identification and response prediction, and compares
-  model performance with a matched split-half reproducibility reference. Across
-  470 coding-variant conditions of TP53, KRAS, GATA1 and JAK1 (321,043 cells),
-  feature-based predictors recovered transcriptional direction, as did a
-  gene-mean baseline without allele information, but neither they nor released
-  perturbation models reliably identified alleles. Split-half references revealed
-  distinct limitations behind similar model scores: TP53 and KRAS were
-  measurement-limited, whereas JAK1 was model-limited, its reference exceeding
-  the best feature-based predictor by 0.36 in perturbation discrimination score.
-  Across 31 configurations from 14 public resources, detection depended on
-  perturbation signal relative to within-condition variation, whereas
-  identification depended on separation from nearby competitors. PertResolve
-  indicates whether a prediction task needs better measurements or better
-  models, and guides benchmark design.
+  A virtual-cell model score cannot show whether the experiment reproducibly
+  resolves the scored distinction, such as between variants of one gene.
+  PertResolve scores each prediction against a split-half reference: the same
+  metric applied to disjoint cell halves of one perturbation. Across 470 coding
+  variants of four genes, predictors recovered the gene-shared response but
+  identified alleles near chance. The split-half reference separated
+  measurement from model limits: TP53 and KRAS measurements did not resolve
+  alleles; JAK1 measurements did (discrimination score 0.807 versus 0.448 for
+  the best predictor). In 29 configurations from 14 genetic, chemical and
+  cytokine resources, 0–84% of perturbations were detected (separable from
+  their reference), a fraction not set by cell count alone. In four screens, at
+  most 5.6% were identified against the nearest of 40 candidates on
+  unnormalized counts; after normalization, identification stayed well below
+  detection (36% versus 92%; 32% versus 67%). Detection and identification must
+  be assessed separately.
 preferred-citation:
   type: article
   title: >-

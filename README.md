@@ -26,7 +26,7 @@
 
 </div>
 
-**PertResolve** is a diagnostic framework for perturbation prediction. It separates **perturbation detection**, **perturbation identification** and **response prediction**, and compares model performance with a matched split-half reproducibility reference from the same measurement. It shows whether a prediction task is limited by the measurement or by the model, and therefore whether further progress requires better experimental measurements or better predictive models.
+**PertResolve** is a diagnostic framework for perturbation prediction. It scores each prediction against a **split-half reference**: the same metric and candidate set applied to two disjoint cell halves of one perturbation. It reports **perturbation detection** (separation from the reference cells), **perturbation identification** (separation from the nearest competitors) and **response prediction** separately, which shows whether a prediction task is limited by the measurement or by the model.
 
 <table align="center">
   <tr>
@@ -45,13 +45,13 @@
 
 ### ✨ Why PertResolve?
 
-A predictor can recover the transcriptional programme shared by variants of a gene without identifying the correct allele. PertResolve uses split-half measurement references to distinguish **measurement-limited** comparisons from **model-limited** ones, and examines how competitor geometry, sampling depth and benchmark size affect evaluation. See the [paper](manuscript/PertResolve_manuscript.pdf) for the evaluated regimes and their scope.
+A predictor can recover the transcriptional programme shared by variants of a gene without identifying the correct allele. PertResolve uses split-half references to distinguish **measurement-limited** comparisons from **model-limited** ones, and examines how competitor geometry, sampling depth and benchmark size affect evaluation. See the [paper](manuscript/PertResolve_manuscript.pdf) for the evaluated regimes and their scope.
 
 <table>
   <tr>
     <td valign="top" width="33%">
       <b>🔬 Measure your dataset</b><br><br>
-      Quantify detection, identification and split-half reproducibility before interpreting model scores.<br><br>
+      Quantify detection, identification and the split-half reference before interpreting model scores.<br><br>
       <a href="#measure-your-dataset">Resolution diagnostics →</a>
     </td>
     <td valign="top" width="33%">
@@ -133,7 +133,7 @@ The report keeps five outputs separate:
 | :--- | :--- |
 | **🔎 Detection** | Does the perturbation separate from its reference? |
 | **🧭 Identification** | Does it separate from its nearest competitor? |
-| **🔁 Split-half reproducibility reference** | Can a disjoint measurement identify the same perturbation? |
+| **🔁 Split-half reference** | Does the same metric, applied to two disjoint cell halves of one perturbation, identify that perturbation? |
 | **📐 Local response geometry** | How far is each perturbation from its nearest competitor, relative to the sampling-noise scale? |
 | **📈 Model-ranking resolution** | How reliably does this benchmark recover the ordering of the diagnostic predictor family? |
 
@@ -220,9 +220,9 @@ print(f"Pearson-δ: {scores['pearson_delta']:.3f}")
 <details>
 <summary><b>Interpretation notes and the paper-specific protocols</b></summary>
 
-Detection and identification answer different comparisons and are not sequential pass/fail gates. The split-half value is a **within-experiment empirical reproducibility reference**, not a mathematical upper bound or a substitute for independent experiments. Model-ranking reliability depends jointly on measurement reproducibility, the model difference and benchmark size.
+Detection and identification answer different comparisons and are not sequential pass/fail gates. The split-half reference is a **within-experiment empirical estimate of cell-sampling reproducibility** at a given depth. It is not a mathematical upper bound or a substitute for independent experiments, and predictors that denoise responses or pool information across conditions can exceed it. Model-ranking reliability depends jointly on measurement reproducibility, the model difference and benchmark size.
 
-The generic diagnostic is not a drop-in reproduction of every paper analysis. Its default graded predictors interpolate toward a shuffled response, and `smallest_resolved_gap` is measured in **mixing-weight units (Δα)**. The paper's controlled-predictor and benchmark-size analyses use their specified constructions; the realized **ΔPDS** in Fig. 6g is a different quantity. Use the dedicated analysis scripts for those results.
+The generic diagnostic is not a drop-in reproduction of every paper analysis. Its default graded predictors interpolate toward a shuffled response, and `smallest_resolved_gap` is measured in **mixing-weight units (Δα)**. The paper's controlled-predictor and benchmark-size analyses use their specified constructions; the realized **ΔPDS** in Fig. 6f is a different quantity. Use the dedicated analysis scripts for those results.
 
 Likewise, the broader count-space panel and the depth-ladder analyses use different preprocessing and inclusion rules. Compare results within the stated representation, cohort, candidate pool and sampling protocol. The [manuscript Methods](manuscript/PertResolve_manuscript.pdf) and [analysis index](scripts/analysis/README.md) provide the definitions.
 
@@ -296,7 +296,7 @@ Provide your processed-data workspace explicitly. Atlas analyses also require th
 export PERTRESOLVE_DATA=/absolute/path/to/processed-pertresolve-workspace
 export PERTRESOLVE_ATLAS_DIR=/absolute/path/to/perturbation-atlases
 
-# Split-half reproducibility reference
+# Split-half reference
 python scripts/analysis/oracle_ceiling.py \
   --base "$PERTRESOLVE_DATA" --out /tmp/pertresolve-reference
 
